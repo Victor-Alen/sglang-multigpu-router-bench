@@ -1,0 +1,75 @@
+/home/thjiang/.local/lib/python3.10/site-packages/huggingface_hub/file_download.py:943: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Fetching 47 files:   0%|          | 0/47 [00:00<?, ?it/s]Still waiting to acquire lock on /home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.2 seconds)
+Downloading 'model-00002-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/c8-5E8k7f3ZCUmBBdwh8BSO0UHM=.802a3abf41ccdeb01931c5e40eb177ea114a1c47f68cb251d75c2de0fe196677.incomplete'
+Downloading 'README.md' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/Xn7B-BWUGOee2Y6hCZtEhtFu4BE=.cbd59303c6fda0281d7e40d6b37a0139c2327c76.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/README.md
+Downloading '.gitattributes' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/wPaCkH-WbT7GsmxMKKrNZTV4nSM=.a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/.gitattributes
+Fetching 47 files:   2%|▏         | 1/47 [00:00<00:36,  1.26it/s]Downloading 'LICENSE' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/DhCjcNQuMpl4FL346qr3tvNUCgY=.5dda3230b4cb5a86e8b120cce004d6e34b195ee4.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/LICENSE
+Fetching 47 files:   9%|▊         | 4/47 [00:00<00:07,  5.42it/s]Downloading 'model-00004-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/toyYwfogk_j0C5l8L_jxBjCzLq0=.5f35d5475cc4730ca9a38f958f74b5322d28acbd4aec30560987ed12e2748d8f.incomplete'
+Downloading 'model-00003-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/PWNPM_wWNnp6nIs8gj6oOrrg2ew=.c3a2ab093723d4981dcc6b20c7f48c444ccd9d8572b59f0bf7caa632715b7d36.incomplete'
+Downloading 'model-00005-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/EtwYRo8De0Vkv6I9LO47MEPYb20=.b7f066aef57e0fe29b516ef743fec7a90518151bd5a9df19263dfdee214dfe4d.incomplete'
+Downloading 'model-00007-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/SmiT0SemvbIf2ku91uIKuWftyOo=.e5ea29c1b8319f85b89aaa3ae801a6d291da8361dab5c6413a9d64b5970c960d.incomplete'
+Downloading 'model-00008-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/amyvjss0w_incvbKg_V9xGbiiyM=.06550d13ac2049282536a364765f6f81855aa8b7d1cc9a0b1561675ddbbf1abc.incomplete'
+Downloading 'model-00006-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/7XGM88vqY97F4SJwm-640SmNXdo=.a1473de38b80322dae16603f76cf706509c0cf6bc4ef020b11f89272df89734c.incomplete'
+Fetching 47 files:  15%|█▍        | 7/47 [00:03<00:24,  1.66it/s]Downloading 'model-00009-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/cCsaOb1KJeVmio0kneb5BwOX7LY=.e0a1998eb4c0d62c40858b96eaa9046c3af469cc8a7bd971a419a079b8ee67af.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00003-of-00037.safetensors
+Downloading 'model-00010-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/8t1xN90Zjv58gGtuVRHtTRz4G2E=.7efe4ecbd1f4368e3af4d0a1e02a731084948c928c1708b74e5ff62edd8e51b9.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00008-of-00037.safetensors
+Downloading 'model-00011-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/_sKyy-epc6OVFYXddtdKuZerSb8=.cf12aa8e041c69bc8edfb94e811582e9080342f3b7ef438005d95a6d2148f97f.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00005-of-00037.safetensors
+Downloading 'model-00012-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/zR5wMyW3bwn8AgOS8r9i8BPGll4=.896275467b140f9a3447f5c7e7661d53b875287a46e434f98035d95215a18e1a.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00004-of-00037.safetensors
+Downloading 'model-00013-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/PWuBP-Hof8RRqr17zbm-lsSqkWg=.091e0a428c3786c0fe75fb9f3445ea7173f0f6af35133a898bf817890d16bec3.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00007-of-00037.safetensors
+Downloading 'model-00014-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/thvUQ1D_SSAk7X9laonYIrmn2cY=.cdb3585244781534f601d22fbba8e2583fe0fc08d46846df86788bb08a4f9b9b.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00009-of-00037.safetensors
+Downloading 'model-00015-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/5165UonhYHQraDFi8a6AzeYNDDA=.8f6d40610c1470d4097c298a3ad6951ae06bf60458d743fb77be4b52753e0b9c.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00013-of-00037.safetensors
+Downloading 'model-00016-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/Pqpxba7EhM6HCzYC2Kg8oCdwqeA=.32b0cb30dcde0bd0a00c2191cd0ced6786aed1126b424e2827987d53cb412eb7.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00011-of-00037.safetensors
+Downloading 'model-00017-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/AQNmR-1e4bk1MxjWIPrc4w1IWwo=.9116ecb031259f72c2085de9c71591a592fb4c9590bedad42ef6dd0c6ca02de0.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00014-of-00037.safetensors
+Downloading 'model-00018-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/TqmnkGgkYOh9oc1C4BkLgoIXUlA=.50c3e64805aefc412a2e3c24c9684e60cdfad5042a5879e237ed28c00a4323cd.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00017-of-00037.safetensors
+Downloading 'model-00019-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/a2SvMG7FKVksm1A2v3jrekT3qiI=.9275ea7913f9f70c62ba13245318a196f04f8494336bc24f93f315a0a3a3d5b5.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00016-of-00037.safetensors
+Downloading 'model-00020-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/1kjP73ObEPQQM877s7QqDKXBL28=.087dd3463d133700f2da7e9d8eb6a752cb4c3a9fcf968b2031f7c0a578e632f2.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00018-of-00037.safetensors
+Downloading 'model-00021-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/29h4zHmYr8E8AuK7X2e-QUtIZBQ=.cd59943f5e87c0ceb76cd5935d6ac5d37546a56ba922c6a0f32aef6ca69c2551.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00020-of-00037.safetensors
+Downloading 'model-00022-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/RakmARBvW4EsjQrnXzyvMcrKi0c=.0e873a7920f6dc3cb7d77ea3461b5347f3cd4fd7d959d7031fd887cee774125d.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00019-of-00037.safetensors
+Downloading 'model-00023-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/J1oMpKdqLPy_kDuyhVBDyxjt37Q=.6893234eee631eba0f2369a3662b06abbd6a3ffb3a071df270764b01cdece9d6.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00023-of-00037.safetensors
+Downloading 'model-00024-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/xzjc0uSa3ivbx-Q3rq86-wwa9YE=.be18adbce7138854a03ce67c6d24b4b0335569469d75674d89a7c35bf1b1a94b.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00021-of-00037.safetensors
+Downloading 'model-00025-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/VOLbaK9jDIzRuVtFgpwoddxh2bw=.b49167af857270e82644d70b5cb15bcc16fff110cecdc002019b086881653795.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00022-of-00037.safetensors
+Downloading 'model-00026-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/LhE6ZZLQusxKmEMsmZjiv-sGpNU=.5c31de1f4370b1f5f151e6f1a0bbc3916fbc1efbaed4086ed503e9c85876762f.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00024-of-00037.safetensors
+Downloading 'model-00027-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/5fgfBW59qVtg2TAriqL_R3GeOGU=.9007ad8b748efd183aac5da812827af95ed06fb885aa986ed8d539d3f46c71b4.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00026-of-00037.safetensors
+Downloading 'model-00028-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/R0uaEycUZSiqEBHfikPKnFSCzSM=.b66cf1a6d0017bb135f39062ff833f2e24fdf376ed4298e5cb866a1dc72803a0.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00027-of-00037.safetensors
+Downloading 'model-00029-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/JTE5g9SG-gdFYoGpgm6XZQASG7E=.9302f5f8a35c25dffe27e0a34ba50c41dd98f79c612e5012f321e4ca906fab0f.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00028-of-00037.safetensors
+Downloading 'model-00030-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/rTylzpwFDUxY9L2SPUxodzJQBG8=.7b73b03e07b9d452b4728ae2ded5ad71f7f4c135fcb8d266286275852c68f3d4.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00029-of-00037.safetensors
+Downloading 'model-00031-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/1hRhBOtgsZ1Z_5BCVcTRwqKxFdQ=.c62718790b43c5f780502ea421adb5e70f9192a972713ca7e628eb5c4f1e759b.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00030-of-00037.safetensors
+Downloading 'model-00032-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/ORxeoQ-HepJsvaViP2YLW_Kh5GE=.8b3e9f57b1e1a437ec54d9ef88ebd2b256b323f968f0de526fe4815a39e813f8.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00031-of-00037.safetensors
+Downloading 'model-00033-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/BtFBv4OsI8JcLHKLMoE3xkqrTN0=.8972bac3d98c35003329d695b1867a2e87a7938918773eef7cd62bfe21331eeb.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00032-of-00037.safetensors
+Downloading 'model-00034-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/pF_eEVXVGljfscQSuvm1bYFxgFI=.0762d964ad4abe025edfd986db3798c88c1199b1e8105fb027f765909dbb07b3.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00033-of-00037.safetensors
+Downloading 'model-00035-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/hVC2w-UuAWXt5GD6lk8ruJPiito=.84b7078fc68cdb4992a6de10bfb666117a32a8f6e7aef7a132b7033d83ec1d05.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00034-of-00037.safetensors
+Downloading 'model-00036-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/GmPoewfbYVtDIyeBjXvpsLuFpnc=.ecfb653ff282bbde48fc27ec9680e82b4b4c51a9d5227a8a4c2c6797855110e8.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00036-of-00037.safetensors
+Downloading 'model-00037-of-00037.safetensors' to '/home/thjiang/models/Qwen2.5-72B-Instruct/.cache/huggingface/download/JpBsDZFuG_PaLqs8Kw_g7II-DWQ=.d9e727663a5f18259d0cba4efaad8145732ea9f9c6794d5ef63a3ef1687768a1.incomplete'
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00035-of-00037.safetensors
+Download complete. Moving file to /home/thjiang/models/Qwen2.5-72B-Instruct/model-00037-of-00037.safetensors

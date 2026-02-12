@@ -1,0 +1,18 @@
+{
+  "rows": 9,
+  "policies": [
+    "rr",
+    "least-load",
+    "cache-aware"
+  ],
+  "reuse": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "concurrency": [
+    4
+  ],
+  "repeats": 1,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_smoke/manifest.jsonl"
+}

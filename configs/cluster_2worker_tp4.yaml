@@ -1,0 +1,5 @@
+workers:
+  - name: worker-0
+    base_url: http://127.0.0.1:30000
+  - name: worker-1
+    base_url: http://127.0.0.1:30001

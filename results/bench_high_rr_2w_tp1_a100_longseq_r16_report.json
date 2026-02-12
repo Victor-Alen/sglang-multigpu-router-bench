@@ -1,0 +1,12 @@
+{
+  "total": 40,
+  "ok": 40,
+  "ttft_ms_p50": 119.66,
+  "ttft_ms_p95": 134.91,
+  "throughput_tps_p50": 11.25,
+  "throughput_tps_p95": 16.2,
+  "worker_counts": {
+    "worker-0": 20,
+    "worker-1": 20
+  }
+}
