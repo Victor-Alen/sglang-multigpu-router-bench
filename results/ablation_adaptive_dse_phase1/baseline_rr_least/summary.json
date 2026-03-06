@@ -1,0 +1,18 @@
+{
+  "rows": 8,
+  "policies": [
+    "rr",
+    "least-load"
+  ],
+  "reuse": [
+    "low",
+    "high"
+  ],
+  "concurrency": [
+    16,
+    32
+  ],
+  "repeats": 1,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/ablation_adaptive_dse_phase1/baseline_rr_least/manifest.jsonl",
+  "experiment_tag": "baseline_rr_least"
+}

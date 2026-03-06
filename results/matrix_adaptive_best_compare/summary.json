@@ -1,0 +1,21 @@
+{
+  "rows": 81,
+  "policies": [
+    "rr",
+    "least-load",
+    "adaptive"
+  ],
+  "reuse": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "concurrency": [
+    4,
+    16,
+    32
+  ],
+  "repeats": 3,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_adaptive_best_compare/manifest.jsonl",
+  "experiment_tag": "adaptive_best_compare"
+}

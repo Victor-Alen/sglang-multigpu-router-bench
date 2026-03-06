@@ -53,10 +53,42 @@ def load_workers(config_path: str, cache_entries: int) -> List[WorkerState]:
     return workers
 
 
+def parse_csv_int(value: str) -> List[int]:
+    return [int(item.strip()) for item in value.split(",") if item.strip()]
+
+
+def parse_csv_float(value: str) -> List[float]:
+    return [float(item.strip()) for item in value.split(",") if item.strip()]
+
+
+def build_adaptive_prefix_weights(args: argparse.Namespace) -> Dict[int, float]:
+    candidates = parse_csv_int(args.prefix_chars_candidates) if args.prefix_chars_candidates else [args.prefix_chars]
+    candidates = sorted({c for c in candidates if c > 0})
+    if not candidates:
+        candidates = [args.prefix_chars]
+
+    if args.adaptive_prefix_weights:
+        raw_weights = parse_csv_float(args.adaptive_prefix_weights)
+        if len(raw_weights) != len(candidates):
+            raise ValueError("adaptive-prefix-weights length must match prefix-chars-candidates length")
+        return {c: w for c, w in zip(candidates, raw_weights)}
+
+    max_prefix = float(max(candidates))
+    return {c: (float(c) / max_prefix) for c in candidates}
+
+
 def create_app(args: argparse.Namespace) -> FastAPI:
     app = FastAPI()
     workers = load_workers(args.config, args.cache_entries)
-    policy = build_policy(args.policy, cache_load_tolerance=args.cache_load_tolerance)
+    prefix_weights = build_adaptive_prefix_weights(args)
+    prefix_candidates = sorted(prefix_weights.keys())
+    policy = build_policy(
+        args.policy,
+        cache_load_tolerance=args.cache_load_tolerance,
+        adaptive_load_penalty=args.adaptive_load_penalty,
+        adaptive_min_cache_score=args.adaptive_min_cache_score,
+        adaptive_prefix_weights=prefix_weights,
+    )
     metrics = RouterMetrics()
     semaphore = asyncio.Semaphore(args.max_in_flight)
 
@@ -65,6 +97,8 @@ def create_app(args: argparse.Namespace) -> FastAPI:
     app.state.metrics = metrics
     app.state.semaphore = semaphore
     app.state.args = args
+    app.state.prefix_candidates = prefix_candidates
+    app.state.prefix_weights = prefix_weights
     app.state.client = httpx.AsyncClient(timeout=args.timeout)
 
     async def healthcheck_loop() -> None:
@@ -93,11 +127,11 @@ def create_app(args: argparse.Namespace) -> FastAPI:
     async def router_metrics() -> Dict[str, object]:
         return metrics.snapshot()
 
-    def choose_worker(fingerprint: Optional[str]) -> WorkerState:
+    def choose_worker(fingerprint: Optional[str], dynamic_fingerprints: Optional[Dict[int, str]]) -> WorkerState:
         healthy = [w for w in workers if w.healthy]
         if not healthy:
             healthy = workers
-        return policy.select(healthy, fingerprint)
+        return policy.select(healthy, fingerprint, dynamic_fingerprints=dynamic_fingerprints)
 
     def route_reason(worker: WorkerState, fingerprint: Optional[str]) -> str:
         if args.policy != "cache-aware":
@@ -112,9 +146,17 @@ def create_app(args: argparse.Namespace) -> FastAPI:
         payload = await request.json()
         prompt = extract_prompt(payload)
         fingerprint = fingerprint_prompt(prompt, args.prefix_chars) if prompt else None
+        dynamic_fingerprints = (
+            {prefix_chars: fingerprint_prompt(prompt, prefix_chars) for prefix_chars in app.state.prefix_candidates}
+            if prompt
+            else None
+        )
+        record_fingerprints = list((dynamic_fingerprints or {}).values()) if dynamic_fingerprints else []
+        if fingerprint and fingerprint not in record_fingerprints:
+            record_fingerprints.append(fingerprint)
 
         async with semaphore:
-            worker = choose_worker(fingerprint)
+            worker = choose_worker(fingerprint, dynamic_fingerprints)
             worker.in_flight += 1
             metrics.set_in_flight(worker.name, worker.in_flight)
 
@@ -122,8 +164,9 @@ def create_app(args: argparse.Namespace) -> FastAPI:
                 worker.in_flight -= 1
                 metrics.set_in_flight(worker.name, worker.in_flight)
                 metrics.record_request(worker.name, latency_ms, ok)
-                if ok and fingerprint:
-                    worker.cache_tracker.record(fingerprint)
+                if ok:
+                    for fp in record_fingerprints:
+                        worker.cache_tracker.record(fp)
 
             for attempt in range(args.max_retries + 1):
                 start = time.time()
@@ -174,13 +217,17 @@ def create_app(args: argparse.Namespace) -> FastAPI:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", required=True, help="Path to configs/cluster.yaml")
-    parser.add_argument("--policy", default="rr", choices=["rr", "least-load", "cache-aware"])
+    parser.add_argument("--policy", default="rr", choices=["rr", "least-load", "cache-aware", "adaptive"])
     parser.add_argument("--max-in-flight", type=int, default=64)
     parser.add_argument("--max-retries", type=int, default=1)
     parser.add_argument("--retry-backoff", type=float, default=0.1)
     parser.add_argument("--prefix-chars", type=int, default=512)
+    parser.add_argument("--prefix-chars-candidates", default="256,512,1024,2048")
     parser.add_argument("--cache-entries", type=int, default=2048)
     parser.add_argument("--cache-load-tolerance", type=int, default=1)
+    parser.add_argument("--adaptive-load-penalty", type=float, default=1.0)
+    parser.add_argument("--adaptive-min-cache-score", type=float, default=1.0)
+    parser.add_argument("--adaptive-prefix-weights", default="")
     parser.add_argument("--health-interval", type=float, default=5.0)
     parser.add_argument("--timeout", type=float, default=60.0)
     parser.add_argument("--host", default="0.0.0.0")

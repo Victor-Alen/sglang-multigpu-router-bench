@@ -1,0 +1,19 @@
+{
+  "rows": 27,
+  "policies": [
+    "cache-aware"
+  ],
+  "reuse": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "concurrency": [
+    4,
+    16,
+    32
+  ],
+  "repeats": 3,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/ablation_cacheaware_stage1/p256_e8192_l2/manifest.jsonl",
+  "experiment_tag": "p256_e8192_l2"
+}

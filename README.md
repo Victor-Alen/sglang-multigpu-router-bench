@@ -1,7 +1,5 @@
 # sglang-multigpu-router-bench
 
-面向“对齐推理优化岗”的 5 天执行计划实现版。
-
 ## 目录结构
 
 - `router/`: 入口路由（RR / least-load / cache-aware）

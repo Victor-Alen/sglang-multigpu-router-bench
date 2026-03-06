@@ -1,0 +1,23 @@
+{
+  "total": 80,
+  "ok": 80,
+  "ttft_ms_p50": 243.89,
+  "ttft_ms_p95": 402.83,
+  "ttft_ms_p99": 407.84,
+  "throughput_tps_p50": 5.28,
+  "throughput_tps_p95": 8.14,
+  "throughput_tps_p99": 9.14,
+  "total_output_tokens_est": 2210,
+  "makespan_sec": 30.086378,
+  "cluster_tps_est": 73.455,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 50,
+  "ttft_slo_goodput_rps": 1.662,
+  "ttft_slo_goodput_tps": 42.478,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 49,
+    "worker-0": 31
+  },
+  "worker_skew_ratio": 0.6125
+}

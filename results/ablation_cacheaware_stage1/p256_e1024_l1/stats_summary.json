@@ -1,0 +1,844 @@
+{
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/ablation_cacheaware_stage1/p256_e1024_l1/manifest.jsonl",
+  "groups": [
+    {
+      "policy": "cache-aware",
+      "reuse": "high",
+      "concurrency": 4,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 310.003333,
+          "std": 12.863504,
+          "ci_low": 295.15,
+          "ci_high": 317.49,
+          "raw": [
+            317.37,
+            317.49,
+            295.15
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 325.616667,
+          "std": 13.458147,
+          "ci_low": 313.77,
+          "ci_high": 340.25,
+          "raw": [
+            340.25,
+            322.83,
+            313.77
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 23.903,
+          "std": 1.672518,
+          "ci_low": 21.98,
+          "ci_high": 25.019,
+          "raw": [
+            24.71,
+            21.98,
+            25.019
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 0.311,
+          "std": 0.013528,
+          "ci_low": 0.298,
+          "ci_high": 0.325,
+          "raw": [
+            0.325,
+            0.31,
+            0.298
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 8.920333,
+          "std": 0.987837,
+          "ci_low": 8.18,
+          "ci_high": 10.042,
+          "raw": [
+            8.539,
+            8.18,
+            10.042
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "raw": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.725,
+          "std": 0.033072,
+          "ci_low": 0.7,
+          "ci_high": 0.7625,
+          "raw": [
+            0.7125,
+            0.7,
+            0.7625
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "high",
+      "concurrency": 16,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 333.523333,
+          "std": 6.587142,
+          "ci_low": 328.2,
+          "ci_high": 340.89,
+          "raw": [
+            331.48,
+            340.89,
+            328.2
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 414.093333,
+          "std": 132.303078,
+          "ci_low": 332.66,
+          "ci_high": 566.75,
+          "raw": [
+            332.66,
+            566.75,
+            342.87
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 68.182,
+          "std": 6.773423,
+          "ci_low": 63.964,
+          "ci_high": 75.995,
+          "raw": [
+            75.995,
+            64.587,
+            63.964
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 1.679333,
+          "std": 0.248359,
+          "ci_low": 1.501,
+          "ci_high": 1.963,
+          "raw": [
+            1.574,
+            1.501,
+            1.963
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 33.605667,
+          "std": 7.651478,
+          "ci_low": 24.95,
+          "ci_high": 39.468,
+          "raw": [
+            39.468,
+            24.95,
+            36.399
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "raw": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.5375,
+          "std": 0.0375,
+          "ci_low": 0.5,
+          "ci_high": 0.575,
+          "raw": [
+            0.5375,
+            0.5,
+            0.575
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "high",
+      "concurrency": 32,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 345.063333,
+          "std": 20.914627,
+          "ci_low": 320.94,
+          "ci_high": 358.11,
+          "raw": [
+            356.14,
+            358.11,
+            320.94
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 353.99,
+          "std": 12.613735,
+          "ci_low": 339.45,
+          "ci_high": 362.0,
+          "raw": [
+            360.52,
+            362.0,
+            339.45
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 111.329667,
+          "std": 17.800959,
+          "ci_low": 93.423,
+          "ci_high": 129.023,
+          "raw": [
+            93.423,
+            111.543,
+            129.023
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 2.573667,
+          "std": 0.323305,
+          "ci_low": 2.364,
+          "ci_high": 2.946,
+          "raw": [
+            2.364,
+            2.411,
+            2.946
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 66.097,
+          "std": 11.385664,
+          "ci_low": 58.031,
+          "ci_high": 79.121,
+          "raw": [
+            58.031,
+            61.139,
+            79.121
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "raw": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.529167,
+          "std": 0.014434,
+          "ci_low": 0.5125,
+          "ci_high": 0.5375,
+          "raw": [
+            0.5375,
+            0.5125,
+            0.5375
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "low",
+      "concurrency": 4,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 306.096667,
+          "std": 3.662845,
+          "ci_low": 301.88,
+          "ci_high": 308.49,
+          "raw": [
+            307.92,
+            308.49,
+            301.88
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 311.996667,
+          "std": 9.284796,
+          "ci_low": 303.69,
+          "ci_high": 322.02,
+          "raw": [
+            322.02,
+            310.28,
+            303.69
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 23.358333,
+          "std": 1.912073,
+          "ci_low": 21.353,
+          "ci_high": 25.161,
+          "raw": [
+            23.561,
+            21.353,
+            25.161
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 0.831,
+          "std": 0.285636,
+          "ci_low": 0.535,
+          "ci_high": 1.105,
+          "raw": [
+            0.535,
+            1.105,
+            0.853
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 13.806,
+          "std": 3.909249,
+          "ci_low": 9.304,
+          "ci_high": 16.342,
+          "raw": [
+            9.304,
+            16.342,
+            15.772
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 0.1875,
+          "std": 0.165359,
+          "ci_low": 0.0,
+          "ci_high": 0.3125,
+          "raw": [
+            0.0,
+            0.25,
+            0.3125
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.583333,
+          "std": 0.040182,
+          "ci_low": 0.5375,
+          "ci_high": 0.6125,
+          "raw": [
+            0.5375,
+            0.6,
+            0.6125
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "low",
+      "concurrency": 16,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 319.346667,
+          "std": 12.150989,
+          "ci_low": 308.94,
+          "ci_high": 332.7,
+          "raw": [
+            332.7,
+            316.4,
+            308.94
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 329.096667,
+          "std": 12.334733,
+          "ci_low": 315.26,
+          "ci_high": 338.94,
+          "raw": [
+            338.94,
+            333.09,
+            315.26
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 74.348,
+          "std": 10.440393,
+          "ci_low": 63.215,
+          "ci_high": 83.92,
+          "raw": [
+            75.909,
+            63.215,
+            83.92
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 2.731333,
+          "std": 0.493247,
+          "ci_low": 2.36,
+          "ci_high": 3.291,
+          "raw": [
+            2.36,
+            2.543,
+            3.291
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 48.382667,
+          "std": 7.467893,
+          "ci_low": 42.109,
+          "ci_high": 56.643,
+          "raw": [
+            42.109,
+            46.396,
+            56.643
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 0.858333,
+          "std": 0.073243,
+          "ci_low": 0.775,
+          "ci_high": 0.9125,
+          "raw": [
+            0.9125,
+            0.8875,
+            0.775
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.5625,
+          "std": 0.054486,
+          "ci_low": 0.5,
+          "ci_high": 0.6,
+          "raw": [
+            0.5,
+            0.6,
+            0.5875
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "low",
+      "concurrency": 32,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 295.503333,
+          "std": 10.705762,
+          "ci_low": 286.57,
+          "ci_high": 307.37,
+          "raw": [
+            307.37,
+            292.57,
+            286.57
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 302.73,
+          "std": 15.276868,
+          "ci_low": 292.26,
+          "ci_high": 320.26,
+          "raw": [
+            320.26,
+            295.67,
+            292.26
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 94.206333,
+          "std": 9.358756,
+          "ci_low": 83.43,
+          "ci_high": 100.294,
+          "raw": [
+            98.895,
+            83.43,
+            100.294
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 4.161667,
+          "std": 0.61115,
+          "ci_low": 3.456,
+          "ci_high": 4.52,
+          "raw": [
+            3.456,
+            4.52,
+            4.509
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 65.493667,
+          "std": 9.27252,
+          "ci_low": 58.607,
+          "ci_high": 76.037,
+          "raw": [
+            61.837,
+            58.607,
+            76.037
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 0.929167,
+          "std": 0.007217,
+          "ci_low": 0.925,
+          "ci_high": 0.9375,
+          "raw": [
+            0.925,
+            0.925,
+            0.9375
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.558333,
+          "std": 0.026021,
+          "ci_low": 0.5375,
+          "ci_high": 0.5875,
+          "raw": [
+            0.5375,
+            0.5875,
+            0.55
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "mid",
+      "concurrency": 4,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 312.606667,
+          "std": 25.810553,
+          "ci_low": 297.63,
+          "ci_high": 342.41,
+          "raw": [
+            342.41,
+            297.63,
+            297.78
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 320.986667,
+          "std": 24.09548,
+          "ci_low": 299.54,
+          "ci_high": 347.06,
+          "raw": [
+            347.06,
+            316.36,
+            299.54
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 23.806,
+          "std": 1.121003,
+          "ci_low": 22.517,
+          "ci_high": 24.553,
+          "raw": [
+            22.517,
+            24.348,
+            24.553
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 0.273,
+          "std": 0.006245,
+          "ci_low": 0.266,
+          "ci_high": 0.278,
+          "raw": [
+            0.266,
+            0.275,
+            0.278
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 9.023,
+          "std": 0.310237,
+          "ci_low": 8.72,
+          "ci_high": 9.34,
+          "raw": [
+            8.72,
+            9.009,
+            9.34
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 0.983333,
+          "std": 0.028868,
+          "ci_low": 0.95,
+          "ci_high": 1.0,
+          "raw": [
+            0.95,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.691667,
+          "std": 0.028868,
+          "ci_low": 0.675,
+          "ci_high": 0.725,
+          "raw": [
+            0.725,
+            0.675,
+            0.675
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "mid",
+      "concurrency": 16,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 352.366667,
+          "std": 12.046752,
+          "ci_low": 341.83,
+          "ci_high": 365.5,
+          "raw": [
+            349.77,
+            365.5,
+            341.83
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 437.866667,
+          "std": 119.015929,
+          "ci_low": 368.2,
+          "ci_high": 575.29,
+          "raw": [
+            370.11,
+            368.2,
+            575.29
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 75.575667,
+          "std": 4.329897,
+          "ci_low": 71.563,
+          "ci_high": 80.165,
+          "raw": [
+            74.999,
+            71.563,
+            80.165
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 1.326667,
+          "std": 0.060699,
+          "ci_low": 1.269,
+          "ci_high": 1.39,
+          "raw": [
+            1.39,
+            1.269,
+            1.321
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 38.411333,
+          "std": 1.82022,
+          "ci_low": 36.416,
+          "ci_high": 39.981,
+          "raw": [
+            38.837,
+            36.416,
+            39.981
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "raw": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.558333,
+          "std": 0.040182,
+          "ci_low": 0.5125,
+          "ci_high": 0.5875,
+          "raw": [
+            0.5125,
+            0.575,
+            0.5875
+          ]
+        }
+      }
+    },
+    {
+      "policy": "cache-aware",
+      "reuse": "mid",
+      "concurrency": 32,
+      "repeats": 3,
+      "metrics": {
+        "ttft_ms_p95": {
+          "n": 3,
+          "mean": 350.823333,
+          "std": 56.511539,
+          "ci_low": 307.98,
+          "ci_high": 414.87,
+          "raw": [
+            307.98,
+            414.87,
+            329.62
+          ]
+        },
+        "ttft_ms_p99": {
+          "n": 3,
+          "mean": 417.706667,
+          "std": 138.609337,
+          "ci_low": 326.89,
+          "ci_high": 577.25,
+          "raw": [
+            326.89,
+            577.25,
+            348.98
+          ]
+        },
+        "cluster_tps_est": {
+          "n": 3,
+          "mean": 120.783667,
+          "std": 15.636445,
+          "ci_low": 102.806,
+          "ci_high": 131.222,
+          "raw": [
+            131.222,
+            102.806,
+            128.323
+          ]
+        },
+        "ttft_slo_goodput_rps": {
+          "n": 3,
+          "mean": 2.587667,
+          "std": 0.11607,
+          "ci_low": 2.474,
+          "ci_high": 2.706,
+          "raw": [
+            2.706,
+            2.474,
+            2.583
+          ]
+        },
+        "ttft_slo_goodput_tps": {
+          "n": 3,
+          "mean": 76.157667,
+          "std": 12.198933,
+          "ci_low": 64.229,
+          "ci_high": 88.61,
+          "raw": [
+            75.634,
+            64.229,
+            88.61
+          ]
+        },
+        "cache_hit_pred_ratio": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0,
+          "raw": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "worker_skew_ratio": {
+          "n": 3,
+          "mean": 0.529167,
+          "std": 0.040182,
+          "ci_low": 0.5,
+          "ci_high": 0.575,
+          "raw": [
+            0.5,
+            0.575,
+            0.5125
+          ]
+        }
+      }
+    }
+  ],
+  "metrics": [
+    "ttft_ms_p95",
+    "ttft_ms_p99",
+    "cluster_tps_est",
+    "ttft_slo_goodput_rps",
+    "ttft_slo_goodput_tps",
+    "cache_hit_pred_ratio",
+    "worker_skew_ratio"
+  ],
+  "ci_level": 0.95,
+  "bootstrap_samples": 2000
+}

@@ -27,11 +27,16 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--prefix-chars-list", default="256,512,1024,2048")
     parser.add_argument("--cache-entries-list", default="1024,4096,8192")
     parser.add_argument("--cache-load-tolerance-list", default="0,1,2,3")
+    parser.add_argument("--policy", default="adaptive", choices=["cache-aware", "adaptive"])
+    parser.add_argument("--adaptive-load-penalty", type=float, default=1.0)
+    parser.add_argument("--adaptive-min-cache-score", type=float, default=1.0)
+    parser.add_argument("--adaptive-prefix-weights", default="")
     parser.add_argument("--router-port-base", type=int, default=19090)
     parser.add_argument("--output-root", default="results/ablation_cacheaware")
     parser.add_argument("--rr-url", default="http://127.0.0.1:18088/v1")
     parser.add_argument("--least-url", default="http://127.0.0.1:18089/v1")
     parser.add_argument("--run-baseline", action="store_true")
+    parser.add_argument("--skip-existing", action="store_true")
     return parser.parse_args()
 
 
@@ -107,30 +112,48 @@ def main() -> None:
                 combo_idx += 1
                 port = args.router_port_base + combo_idx
                 combo_tag = (
-                    f"p{prefix_chars}_e{cache_entries}_l{cache_load_tolerance}"
+                    f"{args.policy.replace('-', '')}_p{prefix_chars}_e{cache_entries}_l{cache_load_tolerance}"
                 )
                 combo_dir = Path(args.output_root) / combo_tag
                 combo_dir.mkdir(parents=True, exist_ok=True)
 
+                summary_json = combo_dir / "summary.json"
+                if args.skip_existing and summary_json.exists():
+                    continue
+
                 router_log = combo_dir / "router_cacheaware.log"
                 with router_log.open("w", encoding="utf-8") as logf:
+                    router_cmd = [
+                        sys.executable,
+                        str(router_py),
+                        "--config",
+                        args.config,
+                        "--policy",
+                        args.policy,
+                        "--prefix-chars",
+                        str(prefix_chars),
+                        "--cache-entries",
+                        str(cache_entries),
+                        "--cache-load-tolerance",
+                        str(cache_load_tolerance),
+                        "--port",
+                        str(port),
+                    ]
+                    if args.policy == "adaptive":
+                        router_cmd.extend(
+                            [
+                                "--prefix-chars-candidates",
+                                args.prefix_chars_list,
+                                "--adaptive-load-penalty",
+                                str(args.adaptive_load_penalty),
+                                "--adaptive-min-cache-score",
+                                str(args.adaptive_min_cache_score),
+                            ]
+                        )
+                        if args.adaptive_prefix_weights:
+                            router_cmd.extend(["--adaptive-prefix-weights", args.adaptive_prefix_weights])
                     router_proc = subprocess.Popen(
-                        [
-                            sys.executable,
-                            str(router_py),
-                            "--config",
-                            args.config,
-                            "--policy",
-                            "cache-aware",
-                            "--prefix-chars",
-                            str(prefix_chars),
-                            "--cache-entries",
-                            str(cache_entries),
-                            "--cache-load-tolerance",
-                            str(cache_load_tolerance),
-                            "--port",
-                            str(port),
-                        ],
+                        router_cmd,
                         cwd=str(repo_root),
                         stdout=logf,
                         stderr=logf,
@@ -150,7 +173,7 @@ def main() -> None:
                         "--reuse",
                         args.reuse,
                         "--policies",
-                        "cache-aware",
+                        args.policy,
                         "--repeats",
                         str(args.repeats),
                         "--background-repeat",
@@ -161,7 +184,7 @@ def main() -> None:
                         str(args.timeout),
                         "--ttft-slo-ms",
                         str(args.ttft_slo_ms),
-                        "--cacheaware-url",
+                        "--adaptive-url" if args.policy == "adaptive" else "--cacheaware-url",
                         f"http://127.0.0.1:{port}/v1",
                         "--output-dir",
                         str(combo_dir),

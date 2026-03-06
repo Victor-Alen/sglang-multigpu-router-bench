@@ -2,7 +2,7 @@ import hashlib
 import itertools
 from collections import deque
 from dataclasses import dataclass
-from typing import Deque, Dict, Optional, Protocol, Sequence, TypeVar
+from typing import Deque, Dict, Mapping, Optional, Protocol, Sequence, TypeVar
 
 
 @dataclass
@@ -54,7 +54,12 @@ TWorker = TypeVar("TWorker", bound=WorkerLike)
 class BasePolicy:
     name = "base"
 
-    def select(self, workers: Sequence[TWorker], fingerprint: Optional[str]) -> TWorker:
+    def select(
+        self,
+        workers: Sequence[TWorker],
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]] = None,
+    ) -> TWorker:
         raise NotImplementedError
 
 
@@ -64,7 +69,12 @@ class RoundRobinPolicy(BasePolicy):
     def __init__(self) -> None:
         self._counter = itertools.count()
 
-    def select(self, workers: Sequence[TWorker], fingerprint: Optional[str]) -> TWorker:
+    def select(
+        self,
+        workers: Sequence[TWorker],
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]] = None,
+    ) -> TWorker:
         idx = next(self._counter) % len(workers)
         return workers[idx]
 
@@ -72,7 +82,12 @@ class RoundRobinPolicy(BasePolicy):
 class LeastLoadPolicy(BasePolicy):
     name = "least-load"
 
-    def select(self, workers: Sequence[TWorker], fingerprint: Optional[str]) -> TWorker:
+    def select(
+        self,
+        workers: Sequence[TWorker],
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]] = None,
+    ) -> TWorker:
         return min(workers, key=lambda w: w.in_flight)
 
 
@@ -82,7 +97,12 @@ class CacheAwarePolicy(BasePolicy):
     def __init__(self, cache_load_tolerance: int = 1) -> None:
         self.cache_load_tolerance = max(0, cache_load_tolerance)
 
-    def select(self, workers: Sequence[TWorker], fingerprint: Optional[str]) -> TWorker:
+    def select(
+        self,
+        workers: Sequence[TWorker],
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]] = None,
+    ) -> TWorker:
         if not fingerprint:
             return min(workers, key=lambda w: w.in_flight)
 
@@ -104,11 +124,81 @@ class CacheAwarePolicy(BasePolicy):
         return best_worker
 
 
-def build_policy(name: str, cache_load_tolerance: int = 1) -> BasePolicy:
+class AdaptivePolicy(BasePolicy):
+    name = "adaptive"
+
+    def __init__(
+        self,
+        cache_load_tolerance: int = 1,
+        load_penalty: float = 1.0,
+        min_cache_score: float = 1.0,
+        prefix_weights: Optional[Mapping[int, float]] = None,
+    ) -> None:
+        self.cache_load_tolerance = max(0, cache_load_tolerance)
+        self.load_penalty = max(0.0, load_penalty)
+        self.min_cache_score = max(0.0, min_cache_score)
+        self.prefix_weights = dict(prefix_weights or {})
+
+    def _cache_score(
+        self,
+        worker: TWorker,
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]],
+    ) -> float:
+        if dynamic_fingerprints:
+            score = 0.0
+            for prefix_chars, fp in dynamic_fingerprints.items():
+                weight = self.prefix_weights.get(prefix_chars, 1.0)
+                score += weight * worker.cache_tracker.score(fp)
+            return score
+        if fingerprint:
+            return float(worker.cache_tracker.score(fingerprint))
+        return 0.0
+
+    def select(
+        self,
+        workers: Sequence[TWorker],
+        fingerprint: Optional[str],
+        dynamic_fingerprints: Optional[Mapping[int, str]] = None,
+    ) -> TWorker:
+        least_loaded = min(workers, key=lambda w: w.in_flight)
+
+        scored = []
+        for worker in workers:
+            cache_score = self._cache_score(worker, fingerprint, dynamic_fingerprints)
+            final_score = cache_score - self.load_penalty * float(worker.in_flight)
+            scored.append((cache_score, final_score, -worker.in_flight, worker))
+        scored.sort(reverse=True, key=lambda item: (item[1], item[0], item[2]))
+
+        best_cache_score, _, _, best_worker = scored[0]
+        if best_cache_score < self.min_cache_score:
+            return least_loaded
+
+        load_gap = best_worker.in_flight - least_loaded.in_flight
+        if load_gap > self.cache_load_tolerance:
+            return least_loaded
+
+        return best_worker
+
+
+def build_policy(
+    name: str,
+    cache_load_tolerance: int = 1,
+    adaptive_load_penalty: float = 1.0,
+    adaptive_min_cache_score: float = 1.0,
+    adaptive_prefix_weights: Optional[Mapping[int, float]] = None,
+) -> BasePolicy:
     if name == RoundRobinPolicy.name:
         return RoundRobinPolicy()
     if name == LeastLoadPolicy.name:
         return LeastLoadPolicy()
     if name == CacheAwarePolicy.name:
         return CacheAwarePolicy(cache_load_tolerance=cache_load_tolerance)
+    if name == AdaptivePolicy.name:
+        return AdaptivePolicy(
+            cache_load_tolerance=cache_load_tolerance,
+            load_penalty=adaptive_load_penalty,
+            min_cache_score=adaptive_min_cache_score,
+            prefix_weights=adaptive_prefix_weights,
+        )
     raise ValueError(f"Unknown policy: {name}")

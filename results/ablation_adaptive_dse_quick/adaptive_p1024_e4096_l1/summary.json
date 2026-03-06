@@ -1,0 +1,17 @@
+{
+  "rows": 4,
+  "policies": [
+    "adaptive"
+  ],
+  "reuse": [
+    "low",
+    "high"
+  ],
+  "concurrency": [
+    16,
+    32
+  ],
+  "repeats": 1,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/ablation_adaptive_dse_quick/adaptive_p1024_e4096_l1/manifest.jsonl",
+  "experiment_tag": "adaptive_p1024_e4096_l1"
+}

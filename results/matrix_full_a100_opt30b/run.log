@@ -1,0 +1,2337 @@
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c16_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 131.38,
+  "ttft_ms_p95": 154.96,
+  "ttft_ms_p99": 157.46,
+  "throughput_tps_p50": 11.02,
+  "throughput_tps_p95": 16.41,
+  "throughput_tps_p99": 17.69,
+  "total_output_tokens_est": 3818,
+  "makespan_sec": 21.324498,
+  "cluster_tps_est": 179.043,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 115,
+  "ttft_slo_goodput_rps": 5.393,
+  "ttft_slo_goodput_tps": 178.668,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 62,
+    "worker-0": 58
+  },
+  "worker_skew_ratio": 0.5167
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c16_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 131.57,
+  "ttft_ms_p95": 154.81,
+  "ttft_ms_p99": 156.2,
+  "throughput_tps_p50": 10.79,
+  "throughput_tps_p95": 15.99,
+  "throughput_tps_p99": 18.1,
+  "total_output_tokens_est": 3383,
+  "makespan_sec": 18.087076,
+  "cluster_tps_est": 187.04,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 114,
+  "ttft_slo_goodput_rps": 6.303,
+  "ttft_slo_goodput_tps": 187.04,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 62,
+    "worker-0": 58
+  },
+  "worker_skew_ratio": 0.5167
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c16_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 132.43,
+  "ttft_ms_p95": 156.61,
+  "ttft_ms_p99": 178.41,
+  "throughput_tps_p50": 11.08,
+  "throughput_tps_p95": 15.78,
+  "throughput_tps_p99": 16.4,
+  "total_output_tokens_est": 3670,
+  "makespan_sec": 22.373184,
+  "cluster_tps_est": 164.036,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 111,
+  "ttft_slo_goodput_rps": 4.961,
+  "ttft_slo_goodput_tps": 164.036,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 59,
+    "worker-0": 61
+  },
+  "worker_skew_ratio": 0.5083
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c16_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 133.48,
+  "ttft_ms_p95": 265.31,
+  "ttft_ms_p99": 266.66,
+  "throughput_tps_p50": 8.76,
+  "throughput_tps_p95": 15.11,
+  "throughput_tps_p99": 16.65,
+  "total_output_tokens_est": 3366,
+  "makespan_sec": 26.444804,
+  "cluster_tps_est": 127.284,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 100,
+  "ttft_slo_goodput_rps": 3.781,
+  "ttft_slo_goodput_tps": 117.377,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 77,
+    "worker-0": 43
+  },
+  "worker_skew_ratio": 0.6417
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 170.18,
+  "ttft_ms_p95": 294.35,
+  "ttft_ms_p99": 361.96,
+  "throughput_tps_p50": 6.39,
+  "throughput_tps_p95": 12.9,
+  "throughput_tps_p99": 13.46,
+  "total_output_tokens_est": 3264,
+  "makespan_sec": 19.563531,
+  "cluster_tps_est": 166.841,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 91,
+  "ttft_slo_goodput_rps": 4.652,
+  "ttft_slo_goodput_tps": 126.562,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 70,
+    "worker-0": 50
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 226.84,
+  "ttft_ms_p95": 285.39,
+  "ttft_ms_p99": 297.08,
+  "throughput_tps_p50": 5.99,
+  "throughput_tps_p95": 8.97,
+  "throughput_tps_p99": 9.91,
+  "total_output_tokens_est": 3099,
+  "makespan_sec": 19.911108,
+  "cluster_tps_est": 155.642,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 78,
+  "ttft_slo_goodput_rps": 3.917,
+  "ttft_slo_goodput_tps": 99.593,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 72,
+    "worker-0": 48
+  },
+  "worker_skew_ratio": 0.6
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 229.87,
+  "ttft_ms_p95": 282.18,
+  "ttft_ms_p99": 298.88,
+  "throughput_tps_p50": 5.37,
+  "throughput_tps_p95": 8.04,
+  "throughput_tps_p99": 10.95,
+  "total_output_tokens_est": 3104,
+  "makespan_sec": 21.4877,
+  "cluster_tps_est": 144.455,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 76,
+  "ttft_slo_goodput_rps": 3.537,
+  "ttft_slo_goodput_tps": 102.896,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 66,
+    "worker-0": 54
+  },
+  "worker_skew_ratio": 0.55
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 194.53,
+  "ttft_ms_p95": 302.08,
+  "ttft_ms_p99": 318.74,
+  "throughput_tps_p50": 5.66,
+  "throughput_tps_p95": 8.43,
+  "throughput_tps_p99": 9.51,
+  "total_output_tokens_est": 3342,
+  "makespan_sec": 22.790659,
+  "cluster_tps_est": 146.639,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 74,
+  "ttft_slo_goodput_rps": 3.247,
+  "ttft_slo_goodput_tps": 99.12,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 249.9,
+  "ttft_ms_p95": 317.27,
+  "ttft_ms_p99": 324.29,
+  "throughput_tps_p50": 5.52,
+  "throughput_tps_p95": 8.55,
+  "throughput_tps_p99": 9.2,
+  "total_output_tokens_est": 3565,
+  "makespan_sec": 24.450522,
+  "cluster_tps_est": 145.805,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 56,
+  "ttft_slo_goodput_rps": 2.29,
+  "ttft_slo_goodput_tps": 65.847,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 65,
+    "worker-0": 55
+  },
+  "worker_skew_ratio": 0.5417
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 238.6,
+  "ttft_ms_p95": 353.59,
+  "ttft_ms_p99": 357.87,
+  "throughput_tps_p50": 5.38,
+  "throughput_tps_p95": 7.72,
+  "throughput_tps_p99": 9.07,
+  "total_output_tokens_est": 3466,
+  "makespan_sec": 26.14017,
+  "cluster_tps_est": 132.593,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 69,
+  "ttft_slo_goodput_rps": 2.64,
+  "ttft_slo_goodput_tps": 73.909,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 69,
+    "worker-0": 51
+  },
+  "worker_skew_ratio": 0.575
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_mid_c32_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 246.64,
+  "ttft_ms_p95": 313.04,
+  "ttft_ms_p99": 370.14,
+  "throughput_tps_p50": 5.75,
+  "throughput_tps_p95": 9.96,
+  "throughput_tps_p99": 10.4,
+  "total_output_tokens_est": 4026,
+  "makespan_sec": 26.544154,
+  "cluster_tps_est": 151.672,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 57,
+  "ttft_slo_goodput_rps": 2.147,
+  "ttft_slo_goodput_tps": 86.723,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 67,
+    "worker-0": 53
+  },
+  "worker_skew_ratio": 0.5583
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 242.21,
+  "ttft_ms_p95": 341.28,
+  "ttft_ms_p99": 346.46,
+  "throughput_tps_p50": 5.76,
+  "throughput_tps_p95": 9.69,
+  "throughput_tps_p99": 10.89,
+  "total_output_tokens_est": 2590,
+  "makespan_sec": 100.78168,
+  "cluster_tps_est": 25.699,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 72,
+  "ttft_slo_goodput_rps": 0.714,
+  "ttft_slo_goodput_tps": 14.397,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 47,
+    "worker-1": 73
+  },
+  "worker_skew_ratio": 0.6083
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 249.82,
+  "ttft_ms_p95": 301.49,
+  "ttft_ms_p99": 317.46,
+  "throughput_tps_p50": 5.83,
+  "throughput_tps_p95": 9.34,
+  "throughput_tps_p99": 11.39,
+  "total_output_tokens_est": 2531,
+  "makespan_sec": 100.661953,
+  "cluster_tps_est": 25.144,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 58,
+  "ttft_slo_goodput_rps": 0.576,
+  "ttft_slo_goodput_tps": 11.226,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 233.53,
+  "ttft_ms_p95": 302.24,
+  "ttft_ms_p99": 303.04,
+  "throughput_tps_p50": 5.7,
+  "throughput_tps_p95": 9.03,
+  "throughput_tps_p99": 10.59,
+  "total_output_tokens_est": 2792,
+  "makespan_sec": 109.849011,
+  "cluster_tps_est": 25.417,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 64,
+  "ttft_slo_goodput_rps": 0.583,
+  "ttft_slo_goodput_tps": 11.898,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 49,
+    "worker-1": 71
+  },
+  "worker_skew_ratio": 0.5917
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 238.01,
+  "ttft_ms_p95": 302.13,
+  "ttft_ms_p99": 303.69,
+  "throughput_tps_p50": 5.64,
+  "throughput_tps_p95": 9.23,
+  "throughput_tps_p99": 11.66,
+  "total_output_tokens_est": 2423,
+  "makespan_sec": 95.53332,
+  "cluster_tps_est": 25.363,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 63,
+  "ttft_slo_goodput_rps": 0.659,
+  "ttft_slo_goodput_tps": 13.629,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 242.67,
+  "ttft_ms_p95": 333.95,
+  "ttft_ms_p99": 673.34,
+  "throughput_tps_p50": 5.51,
+  "throughput_tps_p95": 8.23,
+  "throughput_tps_p99": 9.89,
+  "total_output_tokens_est": 2568,
+  "makespan_sec": 105.369202,
+  "cluster_tps_est": 24.371,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 60,
+  "ttft_slo_goodput_rps": 0.569,
+  "ttft_slo_goodput_tps": 14.701,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 62,
+    "worker-1": 58
+  },
+  "worker_skew_ratio": 0.5167
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 237.04,
+  "ttft_ms_p95": 308.35,
+  "ttft_ms_p99": 312.82,
+  "throughput_tps_p50": 6.0,
+  "throughput_tps_p95": 9.58,
+  "throughput_tps_p99": 10.99,
+  "total_output_tokens_est": 2845,
+  "makespan_sec": 110.197801,
+  "cluster_tps_est": 25.817,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 59,
+  "ttft_slo_goodput_rps": 0.535,
+  "ttft_slo_goodput_tps": 12.087,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 51,
+    "worker-1": 69
+  },
+  "worker_skew_ratio": 0.575
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c4_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 256.64,
+  "ttft_ms_p95": 293.88,
+  "ttft_ms_p99": 301.79,
+  "throughput_tps_p50": 5.71,
+  "throughput_tps_p95": 8.7,
+  "throughput_tps_p99": 12.3,
+  "total_output_tokens_est": 2689,
+  "makespan_sec": 104.088973,
+  "cluster_tps_est": 25.834,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 52,
+  "ttft_slo_goodput_rps": 0.5,
+  "ttft_slo_goodput_tps": 12.374,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 54,
+    "worker-1": 66
+  },
+  "worker_skew_ratio": 0.55
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 245.4,
+  "ttft_ms_p95": 293.12,
+  "ttft_ms_p99": 312.91,
+  "throughput_tps_p50": 4.49,
+  "throughput_tps_p95": 7.34,
+  "throughput_tps_p99": 7.97,
+  "total_output_tokens_est": 2376,
+  "makespan_sec": 33.032782,
+  "cluster_tps_est": 71.929,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 64,
+  "ttft_slo_goodput_rps": 1.937,
+  "ttft_slo_goodput_tps": 39.779,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 72,
+    "worker-0": 48
+  },
+  "worker_skew_ratio": 0.6
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 245.81,
+  "ttft_ms_p95": 346.37,
+  "ttft_ms_p99": 539.81,
+  "throughput_tps_p50": 5.27,
+  "throughput_tps_p95": 8.48,
+  "throughput_tps_p99": 9.95,
+  "total_output_tokens_est": 2846,
+  "makespan_sec": 36.739409,
+  "cluster_tps_est": 77.465,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 72,
+  "ttft_slo_goodput_rps": 1.96,
+  "ttft_slo_goodput_tps": 47.905,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 70,
+    "worker-0": 50
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 247.1,
+  "ttft_ms_p95": 305.31,
+  "ttft_ms_p99": 324.6,
+  "throughput_tps_p50": 5.05,
+  "throughput_tps_p95": 8.65,
+  "throughput_tps_p99": 10.36,
+  "total_output_tokens_est": 2602,
+  "makespan_sec": 35.377798,
+  "cluster_tps_est": 73.549,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 64,
+  "ttft_slo_goodput_rps": 1.809,
+  "ttft_slo_goodput_tps": 44.039,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 246.36,
+  "ttft_ms_p95": 316.23,
+  "ttft_ms_p99": 325.81,
+  "throughput_tps_p50": 5.19,
+  "throughput_tps_p95": 9.02,
+  "throughput_tps_p99": 12.19,
+  "total_output_tokens_est": 2762,
+  "makespan_sec": 33.685613,
+  "cluster_tps_est": 81.993,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 65,
+  "ttft_slo_goodput_rps": 1.93,
+  "ttft_slo_goodput_tps": 51.209,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 68,
+    "worker-0": 52
+  },
+  "worker_skew_ratio": 0.5667
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 258.03,
+  "ttft_ms_p95": 312.23,
+  "ttft_ms_p99": 328.14,
+  "throughput_tps_p50": 4.72,
+  "throughput_tps_p95": 8.96,
+  "throughput_tps_p99": 10.66,
+  "total_output_tokens_est": 2259,
+  "makespan_sec": 29.930603,
+  "cluster_tps_est": 75.475,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 51,
+  "ttft_slo_goodput_rps": 1.704,
+  "ttft_slo_goodput_tps": 37.253,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 70,
+    "worker-0": 50
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 246.89,
+  "ttft_ms_p95": 332.07,
+  "ttft_ms_p99": 356.0,
+  "throughput_tps_p50": 4.92,
+  "throughput_tps_p95": 9.16,
+  "throughput_tps_p99": 10.31,
+  "total_output_tokens_est": 2639,
+  "makespan_sec": 33.187942,
+  "cluster_tps_est": 79.517,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 65,
+  "ttft_slo_goodput_rps": 1.959,
+  "ttft_slo_goodput_tps": 48.572,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c16_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 269.02,
+  "ttft_ms_p95": 327.78,
+  "ttft_ms_p99": 331.72,
+  "throughput_tps_p50": 4.65,
+  "throughput_tps_p95": 8.46,
+  "throughput_tps_p99": 10.75,
+  "total_output_tokens_est": 2435,
+  "makespan_sec": 33.048992,
+  "cluster_tps_est": 73.678,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 39,
+  "ttft_slo_goodput_rps": 1.18,
+  "ttft_slo_goodput_tps": 30.561,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 55,
+    "worker-0": 65
+  },
+  "worker_skew_ratio": 0.5417
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 222.33,
+  "ttft_ms_p95": 324.28,
+  "ttft_ms_p99": 341.23,
+  "throughput_tps_p50": 4.58,
+  "throughput_tps_p95": 7.82,
+  "throughput_tps_p99": 10.02,
+  "total_output_tokens_est": 2506,
+  "makespan_sec": 21.100123,
+  "cluster_tps_est": 118.767,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 61,
+  "ttft_slo_goodput_rps": 2.891,
+  "ttft_slo_goodput_tps": 62.701,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 237.33,
+  "ttft_ms_p95": 325.77,
+  "ttft_ms_p99": 344.33,
+  "throughput_tps_p50": 4.59,
+  "throughput_tps_p95": 8.4,
+  "throughput_tps_p99": 8.95,
+  "total_output_tokens_est": 2937,
+  "makespan_sec": 22.69669,
+  "cluster_tps_est": 129.402,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 65,
+  "ttft_slo_goodput_rps": 2.864,
+  "ttft_slo_goodput_tps": 73.006,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 72,
+    "worker-0": 48
+  },
+  "worker_skew_ratio": 0.6
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 228.51,
+  "ttft_ms_p95": 327.13,
+  "ttft_ms_p99": 345.47,
+  "throughput_tps_p50": 4.55,
+  "throughput_tps_p95": 8.09,
+  "throughput_tps_p99": 8.57,
+  "total_output_tokens_est": 2323,
+  "makespan_sec": 20.906326,
+  "cluster_tps_est": 111.115,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 68,
+  "ttft_slo_goodput_rps": 3.253,
+  "ttft_slo_goodput_tps": 64.717,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 51,
+    "worker-1": 69
+  },
+  "worker_skew_ratio": 0.575
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 255.9,
+  "ttft_ms_p95": 302.67,
+  "ttft_ms_p99": 325.05,
+  "throughput_tps_p50": 5.12,
+  "throughput_tps_p95": 7.97,
+  "throughput_tps_p99": 9.21,
+  "total_output_tokens_est": 3080,
+  "makespan_sec": 22.262962,
+  "cluster_tps_est": 138.346,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 53,
+  "ttft_slo_goodput_rps": 2.381,
+  "ttft_slo_goodput_tps": 67.376,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 67,
+    "worker-0": 53
+  },
+  "worker_skew_ratio": 0.5583
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 256.61,
+  "ttft_ms_p95": 333.03,
+  "ttft_ms_p99": 352.19,
+  "throughput_tps_p50": 4.94,
+  "throughput_tps_p95": 7.15,
+  "throughput_tps_p99": 8.4,
+  "total_output_tokens_est": 2582,
+  "makespan_sec": 21.66168,
+  "cluster_tps_est": 119.197,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 49,
+  "ttft_slo_goodput_rps": 2.262,
+  "ttft_slo_goodput_tps": 46.58,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 70,
+    "worker-0": 50
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 238.51,
+  "ttft_ms_p95": 344.88,
+  "ttft_ms_p99": 348.59,
+  "throughput_tps_p50": 4.55,
+  "throughput_tps_p95": 7.92,
+  "throughput_tps_p99": 9.41,
+  "total_output_tokens_est": 2746,
+  "makespan_sec": 22.831494,
+  "cluster_tps_est": 120.272,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 62,
+  "ttft_slo_goodput_rps": 2.716,
+  "ttft_slo_goodput_tps": 52.997,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 74,
+    "worker-0": 46
+  },
+  "worker_skew_ratio": 0.6167
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/leastload_high_c32_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 235.91,
+  "ttft_ms_p95": 400.58,
+  "ttft_ms_p99": 421.25,
+  "throughput_tps_p50": 4.76,
+  "throughput_tps_p95": 8.19,
+  "throughput_tps_p99": 9.16,
+  "total_output_tokens_est": 2713,
+  "makespan_sec": 25.872479,
+  "cluster_tps_est": 104.86,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 81,
+  "ttft_slo_goodput_rps": 3.131,
+  "ttft_slo_goodput_tps": 72.509,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-1": 75,
+    "worker-0": 45
+  },
+  "worker_skew_ratio": 0.625
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 241.38,
+  "ttft_ms_p95": 292.98,
+  "ttft_ms_p99": 298.24,
+  "throughput_tps_p50": 5.85,
+  "throughput_tps_p95": 9.81,
+  "throughput_tps_p99": 13.05,
+  "total_output_tokens_est": 2439,
+  "makespan_sec": 90.277748,
+  "cluster_tps_est": 27.017,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 66,
+  "ttft_slo_goodput_rps": 0.731,
+  "ttft_slo_goodput_tps": 15.929,
+  "cache_hit_pred_ratio": 0.1,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 231.28,
+  "ttft_ms_p95": 307.03,
+  "ttft_ms_p99": 308.52,
+  "throughput_tps_p50": 5.8,
+  "throughput_tps_p95": 9.63,
+  "throughput_tps_p99": 12.47,
+  "total_output_tokens_est": 1697,
+  "makespan_sec": 72.974806,
+  "cluster_tps_est": 23.255,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 74,
+  "ttft_slo_goodput_rps": 1.014,
+  "ttft_slo_goodput_tps": 15.677,
+  "cache_hit_pred_ratio": 0.2167,
+  "worker_counts": {
+    "worker-1": 72,
+    "worker-0": 48
+  },
+  "worker_skew_ratio": 0.6
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 234.82,
+  "ttft_ms_p95": 291.47,
+  "ttft_ms_p99": 301.95,
+  "throughput_tps_p50": 5.57,
+  "throughput_tps_p95": 9.35,
+  "throughput_tps_p99": 11.58,
+  "total_output_tokens_est": 1587,
+  "makespan_sec": 69.395144,
+  "cluster_tps_est": 22.869,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 76,
+  "ttft_slo_goodput_rps": 1.095,
+  "ttft_slo_goodput_tps": 14.381,
+  "cache_hit_pred_ratio": 0.3167,
+  "worker_counts": {
+    "worker-0": 57,
+    "worker-1": 63
+  },
+  "worker_skew_ratio": 0.525
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 236.31,
+  "ttft_ms_p95": 324.71,
+  "ttft_ms_p99": 334.61,
+  "throughput_tps_p50": 5.7,
+  "throughput_tps_p95": 9.96,
+  "throughput_tps_p99": 14.4,
+  "total_output_tokens_est": 2187,
+  "makespan_sec": 87.046484,
+  "cluster_tps_est": 25.125,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 75,
+  "ttft_slo_goodput_rps": 0.862,
+  "ttft_slo_goodput_tps": 14.923,
+  "cache_hit_pred_ratio": 0.4667,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 234.23,
+  "ttft_ms_p95": 285.06,
+  "ttft_ms_p99": 285.82,
+  "throughput_tps_p50": 5.55,
+  "throughput_tps_p95": 10.69,
+  "throughput_tps_p99": 13.34,
+  "total_output_tokens_est": 2076,
+  "makespan_sec": 86.463803,
+  "cluster_tps_est": 24.01,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 73,
+  "ttft_slo_goodput_rps": 0.844,
+  "ttft_slo_goodput_tps": 16.608,
+  "cache_hit_pred_ratio": 0.6583,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 225.3,
+  "ttft_ms_p95": 322.09,
+  "ttft_ms_p99": 351.47,
+  "throughput_tps_p50": 5.95,
+  "throughput_tps_p95": 10.37,
+  "throughput_tps_p99": 12.03,
+  "total_output_tokens_est": 1950,
+  "makespan_sec": 79.092055,
+  "cluster_tps_est": 24.655,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 79,
+  "ttft_slo_goodput_rps": 0.999,
+  "ttft_slo_goodput_tps": 15.311,
+  "cache_hit_pred_ratio": 0.675,
+  "worker_counts": {
+    "worker-0": 52,
+    "worker-1": 68
+  },
+  "worker_skew_ratio": 0.5667
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c4_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 231.35,
+  "ttft_ms_p95": 289.83,
+  "ttft_ms_p99": 322.99,
+  "throughput_tps_p50": 5.94,
+  "throughput_tps_p95": 9.95,
+  "throughput_tps_p99": 12.57,
+  "total_output_tokens_est": 2538,
+  "makespan_sec": 101.322239,
+  "cluster_tps_est": 25.049,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 84,
+  "ttft_slo_goodput_rps": 0.829,
+  "ttft_slo_goodput_tps": 17.291,
+  "cache_hit_pred_ratio": 0.775,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 233.1,
+  "ttft_ms_p95": 285.53,
+  "ttft_ms_p99": 305.04,
+  "throughput_tps_p50": 5.54,
+  "throughput_tps_p95": 9.3,
+  "throughput_tps_p99": 10.63,
+  "total_output_tokens_est": 2349,
+  "makespan_sec": 28.999954,
+  "cluster_tps_est": 81.0,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 81,
+  "ttft_slo_goodput_rps": 2.793,
+  "ttft_slo_goodput_tps": 53.414,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 239.33,
+  "ttft_ms_p95": 344.94,
+  "ttft_ms_p99": 358.18,
+  "throughput_tps_p50": 4.68,
+  "throughput_tps_p95": 8.49,
+  "throughput_tps_p99": 10.05,
+  "total_output_tokens_est": 2017,
+  "makespan_sec": 30.5186,
+  "cluster_tps_est": 66.091,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 68,
+  "ttft_slo_goodput_rps": 2.228,
+  "ttft_slo_goodput_tps": 40.238,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 231.15,
+  "ttft_ms_p95": 285.27,
+  "ttft_ms_p99": 306.22,
+  "throughput_tps_p50": 4.9,
+  "throughput_tps_p95": 9.74,
+  "throughput_tps_p99": 10.21,
+  "total_output_tokens_est": 2120,
+  "makespan_sec": 24.666177,
+  "cluster_tps_est": 85.948,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 77,
+  "ttft_slo_goodput_rps": 3.122,
+  "ttft_slo_goodput_tps": 58.825,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 57,
+    "worker-1": 63
+  },
+  "worker_skew_ratio": 0.525
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 243.9,
+  "ttft_ms_p95": 344.95,
+  "ttft_ms_p99": 373.73,
+  "throughput_tps_p50": 4.42,
+  "throughput_tps_p95": 9.49,
+  "throughput_tps_p99": 11.12,
+  "total_output_tokens_est": 1891,
+  "makespan_sec": 29.098246,
+  "cluster_tps_est": 64.987,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 76,
+  "ttft_slo_goodput_rps": 2.612,
+  "ttft_slo_goodput_tps": 41.068,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 239.8,
+  "ttft_ms_p95": 294.09,
+  "ttft_ms_p99": 304.59,
+  "throughput_tps_p50": 5.38,
+  "throughput_tps_p95": 10.08,
+  "throughput_tps_p99": 11.05,
+  "total_output_tokens_est": 2071,
+  "makespan_sec": 29.222229,
+  "cluster_tps_est": 70.871,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 67,
+  "ttft_slo_goodput_rps": 2.293,
+  "ttft_slo_goodput_tps": 35.932,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 229.58,
+  "ttft_ms_p95": 322.22,
+  "ttft_ms_p99": 346.74,
+  "throughput_tps_p50": 4.98,
+  "throughput_tps_p95": 11.3,
+  "throughput_tps_p99": 13.16,
+  "total_output_tokens_est": 2274,
+  "makespan_sec": 27.878926,
+  "cluster_tps_est": 81.567,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 77,
+  "ttft_slo_goodput_rps": 2.762,
+  "ttft_slo_goodput_tps": 56.315,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 52,
+    "worker-1": 68
+  },
+  "worker_skew_ratio": 0.5667
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c16_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 239.5,
+  "ttft_ms_p95": 298.98,
+  "ttft_ms_p99": 318.6,
+  "throughput_tps_p50": 5.38,
+  "throughput_tps_p95": 8.75,
+  "throughput_tps_p99": 9.92,
+  "total_output_tokens_est": 2517,
+  "makespan_sec": 33.150047,
+  "cluster_tps_est": 75.927,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 80,
+  "ttft_slo_goodput_rps": 2.413,
+  "ttft_slo_goodput_tps": 47.572,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 227.25,
+  "ttft_ms_p95": 319.24,
+  "ttft_ms_p99": 332.84,
+  "throughput_tps_p50": 4.53,
+  "throughput_tps_p95": 10.48,
+  "throughput_tps_p99": 11.02,
+  "total_output_tokens_est": 2161,
+  "makespan_sec": 18.583631,
+  "cluster_tps_est": 116.285,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 69,
+  "ttft_slo_goodput_rps": 3.713,
+  "ttft_slo_goodput_tps": 68.716,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 215.4,
+  "ttft_ms_p95": 286.72,
+  "ttft_ms_p99": 297.03,
+  "throughput_tps_p50": 4.74,
+  "throughput_tps_p95": 7.58,
+  "throughput_tps_p99": 8.89,
+  "total_output_tokens_est": 1870,
+  "makespan_sec": 17.268343,
+  "cluster_tps_est": 108.291,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 82,
+  "ttft_slo_goodput_rps": 4.749,
+  "ttft_slo_goodput_tps": 70.65,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 235.98,
+  "ttft_ms_p95": 299.63,
+  "ttft_ms_p99": 317.57,
+  "throughput_tps_p50": 4.59,
+  "throughput_tps_p95": 8.19,
+  "throughput_tps_p99": 8.88,
+  "total_output_tokens_est": 2241,
+  "makespan_sec": 18.843206,
+  "cluster_tps_est": 118.929,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 81,
+  "ttft_slo_goodput_rps": 4.299,
+  "ttft_slo_goodput_tps": 79.392,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 57,
+    "worker-1": 63
+  },
+  "worker_skew_ratio": 0.525
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 213.24,
+  "ttft_ms_p95": 302.84,
+  "ttft_ms_p99": 330.37,
+  "throughput_tps_p50": 4.92,
+  "throughput_tps_p95": 7.97,
+  "throughput_tps_p99": 8.65,
+  "total_output_tokens_est": 2337,
+  "makespan_sec": 19.443195,
+  "cluster_tps_est": 120.196,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 82,
+  "ttft_slo_goodput_rps": 4.217,
+  "ttft_slo_goodput_tps": 79.462,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 218.53,
+  "ttft_ms_p95": 310.47,
+  "ttft_ms_p99": 325.27,
+  "throughput_tps_p50": 4.81,
+  "throughput_tps_p95": 8.06,
+  "throughput_tps_p99": 9.0,
+  "total_output_tokens_est": 2455,
+  "makespan_sec": 21.481282,
+  "cluster_tps_est": 114.286,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 77,
+  "ttft_slo_goodput_rps": 3.585,
+  "ttft_slo_goodput_tps": 73.04,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 56,
+    "worker-1": 64
+  },
+  "worker_skew_ratio": 0.5333
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 201.97,
+  "ttft_ms_p95": 306.16,
+  "ttft_ms_p99": 322.76,
+  "throughput_tps_p50": 5.05,
+  "throughput_tps_p95": 8.92,
+  "throughput_tps_p99": 10.13,
+  "total_output_tokens_est": 2366,
+  "makespan_sec": 20.237305,
+  "cluster_tps_est": 116.913,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 86,
+  "ttft_slo_goodput_rps": 4.25,
+  "ttft_slo_goodput_tps": 85.782,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 52,
+    "worker-1": 68
+  },
+  "worker_skew_ratio": 0.5667
+}
+workload=low total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_low_c32_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 216.18,
+  "ttft_ms_p95": 302.66,
+  "ttft_ms_p99": 323.26,
+  "throughput_tps_p50": 4.42,
+  "throughput_tps_p95": 8.25,
+  "throughput_tps_p99": 9.0,
+  "total_output_tokens_est": 2283,
+  "makespan_sec": 18.446281,
+  "cluster_tps_est": 123.765,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 82,
+  "ttft_slo_goodput_rps": 4.445,
+  "ttft_slo_goodput_tps": 92.647,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 50,
+    "worker-1": 70
+  },
+  "worker_skew_ratio": 0.5833
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 311.65,
+  "ttft_ms_p95": 338.88,
+  "ttft_ms_p99": 361.87,
+  "throughput_tps_p50": 4.87,
+  "throughput_tps_p95": 7.15,
+  "throughput_tps_p99": 10.0,
+  "total_output_tokens_est": 3110,
+  "makespan_sec": 147.424877,
+  "cluster_tps_est": 21.095,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 8,
+  "ttft_slo_goodput_rps": 0.054,
+  "ttft_slo_goodput_tps": 0.502,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 287.8,
+  "ttft_ms_p95": 310.41,
+  "ttft_ms_p99": 578.55,
+  "throughput_tps_p50": 5.59,
+  "throughput_tps_p95": 7.55,
+  "throughput_tps_p99": 8.07,
+  "total_output_tokens_est": 3340,
+  "makespan_sec": 147.988811,
+  "cluster_tps_est": 22.569,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 7,
+  "ttft_slo_goodput_rps": 0.047,
+  "ttft_slo_goodput_tps": 1.71,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 285.94,
+  "ttft_ms_p95": 384.68,
+  "ttft_ms_p99": 407.66,
+  "throughput_tps_p50": 5.36,
+  "throughput_tps_p95": 7.44,
+  "throughput_tps_p99": 9.55,
+  "total_output_tokens_est": 3405,
+  "makespan_sec": 153.980067,
+  "cluster_tps_est": 22.113,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.026,
+  "ttft_slo_goodput_tps": 1.046,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 285.96,
+  "ttft_ms_p95": 288.31,
+  "ttft_ms_p99": 311.62,
+  "throughput_tps_p50": 5.62,
+  "throughput_tps_p95": 7.42,
+  "throughput_tps_p99": 8.13,
+  "total_output_tokens_est": 3619,
+  "makespan_sec": 152.824189,
+  "cluster_tps_est": 23.681,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.026,
+  "ttft_slo_goodput_tps": 1.106,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 277.39,
+  "ttft_ms_p95": 345.41,
+  "ttft_ms_p99": 460.48,
+  "throughput_tps_p50": 5.25,
+  "throughput_tps_p95": 7.94,
+  "throughput_tps_p99": 8.91,
+  "total_output_tokens_est": 3233,
+  "makespan_sec": 147.741759,
+  "cluster_tps_est": 21.883,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 7,
+  "ttft_slo_goodput_rps": 0.047,
+  "ttft_slo_goodput_tps": 1.293,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 278.71,
+  "ttft_ms_p95": 303.78,
+  "ttft_ms_p99": 322.4,
+  "throughput_tps_p50": 5.21,
+  "throughput_tps_p95": 7.68,
+  "throughput_tps_p99": 8.59,
+  "total_output_tokens_est": 3214,
+  "makespan_sec": 142.871039,
+  "cluster_tps_est": 22.496,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.028,
+  "ttft_slo_goodput_tps": 0.686,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c4_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 282.39,
+  "ttft_ms_p95": 305.67,
+  "ttft_ms_p99": 375.39,
+  "throughput_tps_p50": 5.09,
+  "throughput_tps_p95": 7.37,
+  "throughput_tps_p99": 7.77,
+  "total_output_tokens_est": 3145,
+  "makespan_sec": 138.347561,
+  "cluster_tps_est": 22.733,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.029,
+  "ttft_slo_goodput_tps": 0.73,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 318.81,
+  "ttft_ms_p95": 345.65,
+  "ttft_ms_p99": 349.12,
+  "throughput_tps_p50": 3.95,
+  "throughput_tps_p95": 6.0,
+  "throughput_tps_p99": 6.78,
+  "total_output_tokens_est": 3600,
+  "makespan_sec": 55.147924,
+  "cluster_tps_est": 65.279,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.199,
+  "ttft_slo_goodput_tps": 7.942,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 317.2,
+  "ttft_ms_p95": 342.79,
+  "ttft_ms_p99": 343.87,
+  "throughput_tps_p50": 4.26,
+  "throughput_tps_p95": 5.64,
+  "throughput_tps_p99": 7.26,
+  "total_output_tokens_est": 3577,
+  "makespan_sec": 55.361875,
+  "cluster_tps_est": 64.611,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.199,
+  "ttft_slo_goodput_tps": 4.588,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 300.17,
+  "ttft_ms_p95": 327.44,
+  "ttft_ms_p99": 328.76,
+  "throughput_tps_p50": 4.51,
+  "throughput_tps_p95": 7.45,
+  "throughput_tps_p99": 8.22,
+  "total_output_tokens_est": 3266,
+  "makespan_sec": 45.207401,
+  "cluster_tps_est": 72.245,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 29,
+  "ttft_slo_goodput_rps": 0.641,
+  "ttft_slo_goodput_tps": 15.197,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 302.0,
+  "ttft_ms_p95": 326.77,
+  "ttft_ms_p99": 329.95,
+  "throughput_tps_p50": 3.98,
+  "throughput_tps_p95": 6.05,
+  "throughput_tps_p99": 6.81,
+  "total_output_tokens_est": 3310,
+  "makespan_sec": 49.541152,
+  "cluster_tps_est": 66.813,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 15,
+  "ttft_slo_goodput_rps": 0.303,
+  "ttft_slo_goodput_tps": 7.388,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 331.05,
+  "ttft_ms_p95": 370.82,
+  "ttft_ms_p99": 377.48,
+  "throughput_tps_p50": 3.7,
+  "throughput_tps_p95": 5.97,
+  "throughput_tps_p99": 6.57,
+  "total_output_tokens_est": 3016,
+  "makespan_sec": 51.25563,
+  "cluster_tps_est": 58.842,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.215,
+  "ttft_slo_goodput_tps": 5.619,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 283.38,
+  "ttft_ms_p95": 309.65,
+  "ttft_ms_p99": 311.73,
+  "throughput_tps_p50": 4.4,
+  "throughput_tps_p95": 6.28,
+  "throughput_tps_p99": 6.7,
+  "total_output_tokens_est": 3059,
+  "makespan_sec": 44.796391,
+  "cluster_tps_est": 68.287,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 16,
+  "ttft_slo_goodput_rps": 0.357,
+  "ttft_slo_goodput_tps": 12.657,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c16_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 306.63,
+  "ttft_ms_p95": 332.29,
+  "ttft_ms_p99": 822.92,
+  "throughput_tps_p50": 4.17,
+  "throughput_tps_p95": 5.97,
+  "throughput_tps_p99": 6.25,
+  "total_output_tokens_est": 3283,
+  "makespan_sec": 50.386736,
+  "cluster_tps_est": 65.156,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 14,
+  "ttft_slo_goodput_rps": 0.278,
+  "ttft_slo_goodput_tps": 7.641,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 351.87,
+  "ttft_ms_p95": 408.66,
+  "ttft_ms_p99": 411.6,
+  "throughput_tps_p50": 3.13,
+  "throughput_tps_p95": 4.82,
+  "throughput_tps_p99": 5.33,
+  "total_output_tokens_est": 3273,
+  "makespan_sec": 35.253287,
+  "cluster_tps_est": 92.842,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 29,
+  "ttft_slo_goodput_rps": 0.823,
+  "ttft_slo_goodput_tps": 26.551,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 290.0,
+  "ttft_ms_p95": 336.65,
+  "ttft_ms_p99": 610.55,
+  "throughput_tps_p50": 3.61,
+  "throughput_tps_p95": 5.84,
+  "throughput_tps_p99": 6.81,
+  "total_output_tokens_est": 3044,
+  "makespan_sec": 28.660085,
+  "cluster_tps_est": 106.21,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 16,
+  "ttft_slo_goodput_rps": 0.558,
+  "ttft_slo_goodput_tps": 13.608,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 285.51,
+  "ttft_ms_p95": 338.11,
+  "ttft_ms_p99": 435.85,
+  "throughput_tps_p50": 3.7,
+  "throughput_tps_p95": 5.74,
+  "throughput_tps_p99": 6.52,
+  "total_output_tokens_est": 3437,
+  "makespan_sec": 31.165945,
+  "cluster_tps_est": 110.281,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 9,
+  "ttft_slo_goodput_rps": 0.289,
+  "ttft_slo_goodput_tps": 9.401,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 290.7,
+  "ttft_ms_p95": 355.81,
+  "ttft_ms_p99": 357.38,
+  "throughput_tps_p50": 3.64,
+  "throughput_tps_p95": 6.08,
+  "throughput_tps_p99": 6.58,
+  "total_output_tokens_est": 3628,
+  "makespan_sec": 32.335572,
+  "cluster_tps_est": 112.198,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 23,
+  "ttft_slo_goodput_rps": 0.711,
+  "ttft_slo_goodput_tps": 26.132,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 311.14,
+  "ttft_ms_p95": 384.02,
+  "ttft_ms_p99": 386.19,
+  "throughput_tps_p50": 3.41,
+  "throughput_tps_p95": 4.84,
+  "throughput_tps_p99": 5.6,
+  "total_output_tokens_est": 3342,
+  "makespan_sec": 33.123993,
+  "cluster_tps_est": 100.894,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 5,
+  "ttft_slo_goodput_rps": 0.151,
+  "ttft_slo_goodput_tps": 0.755,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 308.36,
+  "ttft_ms_p95": 358.03,
+  "ttft_ms_p99": 364.61,
+  "throughput_tps_p50": 3.41,
+  "throughput_tps_p95": 5.68,
+  "throughput_tps_p99": 6.16,
+  "total_output_tokens_est": 3551,
+  "makespan_sec": 33.219526,
+  "cluster_tps_est": 106.895,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 5,
+  "ttft_slo_goodput_rps": 0.151,
+  "ttft_slo_goodput_tps": 6.111,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=mid total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_mid_c32_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 295.09,
+  "ttft_ms_p95": 343.23,
+  "ttft_ms_p99": 352.6,
+  "throughput_tps_p50": 3.71,
+  "throughput_tps_p95": 5.55,
+  "throughput_tps_p99": 6.54,
+  "total_output_tokens_est": 3096,
+  "makespan_sec": 28.836208,
+  "cluster_tps_est": 107.365,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.381,
+  "ttft_slo_goodput_tps": 10.126,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 294.14,
+  "ttft_ms_p95": 316.81,
+  "ttft_ms_p99": 318.96,
+  "throughput_tps_p50": 5.09,
+  "throughput_tps_p95": 6.99,
+  "throughput_tps_p99": 7.79,
+  "total_output_tokens_est": 2779,
+  "makespan_sec": 128.285374,
+  "cluster_tps_est": 21.663,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.031,
+  "ttft_slo_goodput_tps": 1.582,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 286.93,
+  "ttft_ms_p95": 309.07,
+  "ttft_ms_p99": 311.66,
+  "throughput_tps_p50": 4.3,
+  "throughput_tps_p95": 6.55,
+  "throughput_tps_p99": 7.85,
+  "total_output_tokens_est": 2322,
+  "makespan_sec": 115.258342,
+  "cluster_tps_est": 20.146,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.035,
+  "ttft_slo_goodput_tps": 0.85,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 286.7,
+  "ttft_ms_p95": 307.46,
+  "ttft_ms_p99": 672.31,
+  "throughput_tps_p50": 4.57,
+  "throughput_tps_p95": 6.93,
+  "throughput_tps_p99": 7.59,
+  "total_output_tokens_est": 2638,
+  "makespan_sec": 126.162479,
+  "cluster_tps_est": 20.91,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 3,
+  "ttft_slo_goodput_rps": 0.024,
+  "ttft_slo_goodput_tps": 0.198,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 282.81,
+  "ttft_ms_p95": 326.83,
+  "ttft_ms_p99": 348.13,
+  "throughput_tps_p50": 4.61,
+  "throughput_tps_p95": 6.96,
+  "throughput_tps_p99": 7.74,
+  "total_output_tokens_est": 2607,
+  "makespan_sec": 122.130689,
+  "cluster_tps_est": 21.346,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 5,
+  "ttft_slo_goodput_rps": 0.041,
+  "ttft_slo_goodput_tps": 0.254,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 284.01,
+  "ttft_ms_p95": 287.62,
+  "ttft_ms_p99": 309.63,
+  "throughput_tps_p50": 4.43,
+  "throughput_tps_p95": 6.93,
+  "throughput_tps_p99": 8.1,
+  "total_output_tokens_est": 2294,
+  "makespan_sec": 107.225386,
+  "cluster_tps_est": 21.394,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 3,
+  "ttft_slo_goodput_rps": 0.028,
+  "ttft_slo_goodput_tps": 0.27,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 284.87,
+  "ttft_ms_p95": 305.09,
+  "ttft_ms_p99": 310.26,
+  "throughput_tps_p50": 4.64,
+  "throughput_tps_p95": 7.33,
+  "throughput_tps_p99": 7.87,
+  "total_output_tokens_est": 2773,
+  "makespan_sec": 127.530934,
+  "cluster_tps_est": 21.744,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 4,
+  "ttft_slo_goodput_rps": 0.031,
+  "ttft_slo_goodput_tps": 1.192,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c4_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 285.34,
+  "ttft_ms_p95": 328.73,
+  "ttft_ms_p99": 350.18,
+  "throughput_tps_p50": 4.99,
+  "throughput_tps_p95": 7.14,
+  "throughput_tps_p99": 8.67,
+  "total_output_tokens_est": 2991,
+  "makespan_sec": 141.736379,
+  "cluster_tps_est": 21.103,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 3,
+  "ttft_slo_goodput_rps": 0.021,
+  "ttft_slo_goodput_tps": 0.402,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 309.1,
+  "ttft_ms_p95": 334.36,
+  "ttft_ms_p99": 488.07,
+  "throughput_tps_p50": 3.49,
+  "throughput_tps_p95": 5.64,
+  "throughput_tps_p99": 6.47,
+  "total_output_tokens_est": 2551,
+  "makespan_sec": 42.314737,
+  "cluster_tps_est": 60.286,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 10,
+  "ttft_slo_goodput_rps": 0.236,
+  "ttft_slo_goodput_tps": 6.664,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 307.8,
+  "ttft_ms_p95": 332.88,
+  "ttft_ms_p99": 336.41,
+  "throughput_tps_p50": 3.64,
+  "throughput_tps_p95": 5.09,
+  "throughput_tps_p99": 6.18,
+  "total_output_tokens_est": 2406,
+  "makespan_sec": 42.975025,
+  "cluster_tps_est": 55.986,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 12,
+  "ttft_slo_goodput_rps": 0.279,
+  "ttft_slo_goodput_tps": 3.56,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 294.62,
+  "ttft_ms_p95": 333.44,
+  "ttft_ms_p99": 335.04,
+  "throughput_tps_p50": 3.95,
+  "throughput_tps_p95": 5.89,
+  "throughput_tps_p99": 6.41,
+  "total_output_tokens_est": 3016,
+  "makespan_sec": 46.647623,
+  "cluster_tps_est": 64.655,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 9,
+  "ttft_slo_goodput_rps": 0.193,
+  "ttft_slo_goodput_tps": 5.252,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 309.29,
+  "ttft_ms_p95": 332.92,
+  "ttft_ms_p99": 336.18,
+  "throughput_tps_p50": 4.14,
+  "throughput_tps_p95": 5.55,
+  "throughput_tps_p99": 6.26,
+  "total_output_tokens_est": 3087,
+  "makespan_sec": 47.985606,
+  "cluster_tps_est": 64.332,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 12,
+  "ttft_slo_goodput_rps": 0.25,
+  "ttft_slo_goodput_tps": 8.273,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 297.69,
+  "ttft_ms_p95": 333.35,
+  "ttft_ms_p99": 336.3,
+  "throughput_tps_p50": 3.56,
+  "throughput_tps_p95": 5.2,
+  "throughput_tps_p99": 6.62,
+  "total_output_tokens_est": 2502,
+  "makespan_sec": 42.905907,
+  "cluster_tps_est": 58.314,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 10,
+  "ttft_slo_goodput_rps": 0.233,
+  "ttft_slo_goodput_tps": 3.636,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 307.37,
+  "ttft_ms_p95": 334.54,
+  "ttft_ms_p99": 335.65,
+  "throughput_tps_p50": 3.83,
+  "throughput_tps_p95": 5.3,
+  "throughput_tps_p99": 5.98,
+  "total_output_tokens_est": 2636,
+  "makespan_sec": 43.535872,
+  "cluster_tps_est": 60.548,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.253,
+  "ttft_slo_goodput_tps": 5.995,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c16_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 307.74,
+  "ttft_ms_p95": 335.49,
+  "ttft_ms_p99": 338.33,
+  "throughput_tps_p50": 3.63,
+  "throughput_tps_p95": 5.68,
+  "throughput_tps_p99": 6.76,
+  "total_output_tokens_est": 2568,
+  "makespan_sec": 41.882372,
+  "cluster_tps_est": 61.315,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 11,
+  "ttft_slo_goodput_rps": 0.263,
+  "ttft_slo_goodput_tps": 4.537,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r1.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 308.29,
+  "ttft_ms_p95": 357.65,
+  "ttft_ms_p99": 367.75,
+  "throughput_tps_p50": 3.15,
+  "throughput_tps_p95": 5.47,
+  "throughput_tps_p99": 6.27,
+  "total_output_tokens_est": 2670,
+  "makespan_sec": 27.693591,
+  "cluster_tps_est": 96.412,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 15,
+  "ttft_slo_goodput_rps": 0.542,
+  "ttft_slo_goodput_tps": 8.161,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r2.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 264.88,
+  "ttft_ms_p95": 340.1,
+  "ttft_ms_p99": 348.0,
+  "throughput_tps_p50": 3.27,
+  "throughput_tps_p95": 5.47,
+  "throughput_tps_p99": 5.91,
+  "total_output_tokens_est": 2316,
+  "makespan_sec": 26.564837,
+  "cluster_tps_est": 87.183,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 41,
+  "ttft_slo_goodput_rps": 1.543,
+  "ttft_slo_goodput_tps": 31.734,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r3.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 345.24,
+  "ttft_ms_p95": 430.7,
+  "ttft_ms_p99": 433.16,
+  "throughput_tps_p50": 2.92,
+  "throughput_tps_p95": 5.68,
+  "throughput_tps_p99": 6.3,
+  "total_output_tokens_est": 2773,
+  "makespan_sec": 32.625284,
+  "cluster_tps_est": 84.995,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 37,
+  "ttft_slo_goodput_rps": 1.134,
+  "ttft_slo_goodput_tps": 30.253,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r4.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 278.19,
+  "ttft_ms_p95": 329.18,
+  "ttft_ms_p99": 333.3,
+  "throughput_tps_p50": 3.33,
+  "throughput_tps_p95": 5.45,
+  "throughput_tps_p99": 5.99,
+  "total_output_tokens_est": 2196,
+  "makespan_sec": 22.325112,
+  "cluster_tps_est": 98.365,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 28,
+  "ttft_slo_goodput_rps": 1.254,
+  "ttft_slo_goodput_tps": 27.189,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r5.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 280.1,
+  "ttft_ms_p95": 335.76,
+  "ttft_ms_p99": 359.37,
+  "throughput_tps_p50": 3.47,
+  "throughput_tps_p95": 5.24,
+  "throughput_tps_p99": 5.41,
+  "total_output_tokens_est": 2473,
+  "makespan_sec": 25.686061,
+  "cluster_tps_est": 96.278,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 14,
+  "ttft_slo_goodput_rps": 0.545,
+  "ttft_slo_goodput_tps": 17.714,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r6.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 307.64,
+  "ttft_ms_p95": 386.91,
+  "ttft_ms_p99": 395.93,
+  "throughput_tps_p50": 3.32,
+  "throughput_tps_p95": 5.06,
+  "throughput_tps_p99": 5.47,
+  "total_output_tokens_est": 3055,
+  "makespan_sec": 31.939355,
+  "cluster_tps_est": 95.65,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 32,
+  "ttft_slo_goodput_rps": 1.002,
+  "ttft_slo_goodput_tps": 30.182,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+workload=high total=120 ok=120
+output=/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/raw/cacheaware_high_c32_r7.jsonl
+{
+  "total": 120,
+  "ok": 120,
+  "ttft_ms_p50": 314.52,
+  "ttft_ms_p95": 361.84,
+  "ttft_ms_p99": 366.5,
+  "throughput_tps_p50": 2.93,
+  "throughput_tps_p95": 5.02,
+  "throughput_tps_p99": 5.99,
+  "total_output_tokens_est": 2399,
+  "makespan_sec": 27.905272,
+  "cluster_tps_est": 85.969,
+  "ttft_slo_ms": 250.0,
+  "ttft_slo_ok": 15,
+  "ttft_slo_goodput_rps": 0.538,
+  "ttft_slo_goodput_tps": 12.614,
+  "cache_hit_pred_ratio": 1.0,
+  "worker_counts": {
+    "worker-0": 120
+  },
+  "worker_skew_ratio": 1.0
+}
+stats json: /home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/stats_summary.json
+stats csv:  /home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/stats_summary.csv
+matrix manifest: /home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/manifest.jsonl
+matrix summary:  /home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/summary.json

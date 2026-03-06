@@ -30,8 +30,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--rr-url", default="http://127.0.0.1:18088/v1")
     parser.add_argument("--least-url", default="http://127.0.0.1:18089/v1")
     parser.add_argument("--cacheaware-url", default="http://127.0.0.1:18090/v1")
+    parser.add_argument("--adaptive-url", default="http://127.0.0.1:18091/v1")
     parser.add_argument("--output-dir", default="results/matrix")
     parser.add_argument("--experiment-tag", default="")
+    parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--skip-existing", action="store_true")
     parser.add_argument("--run-stats", action="store_true")
     return parser.parse_args()
 
@@ -41,6 +44,7 @@ def policy_to_url(args: argparse.Namespace) -> Dict[str, str]:
         "rr": args.rr_url,
         "least-load": args.least_url,
         "cache-aware": args.cacheaware_url,
+        "adaptive": args.adaptive_url,
     }
 
 
@@ -50,6 +54,20 @@ def safe_policy_name(policy: str) -> str:
 
 def run_command(cmd: List[str], workdir: Path) -> None:
     subprocess.run(cmd, cwd=str(workdir), check=True)
+
+
+def load_existing_manifest(manifest_path: Path) -> Dict[str, dict]:
+    rows_by_stem: Dict[str, dict] = {}
+    if not manifest_path.exists():
+        return rows_by_stem
+    with manifest_path.open("r", encoding="utf-8") as f:
+        for line in f:
+            row = json.loads(line)
+            report_path = Path(str(row.get("report_path", "")))
+            stem = report_path.name.replace("_report.json", "") if report_path.name else ""
+            if stem:
+                rows_by_stem[stem] = row
+    return rows_by_stem
 
 
 def main() -> None:
@@ -70,7 +88,19 @@ def main() -> None:
     policies = parse_csv_str(args.policies)
     policy_urls = policy_to_url(args)
 
-    rows = []
+    manifest_path = out_root / "manifest.jsonl"
+    existing_rows = load_existing_manifest(manifest_path) if args.resume else {}
+    rows: Dict[str, dict] = dict(existing_rows)
+
+    def upsert_row(stem: str, row: dict) -> None:
+        rows[stem] = row
+
+    if manifest_path.exists() and args.resume:
+        manifest_mode = "a"
+    else:
+        manifest_mode = "w"
+    manifest_file = manifest_path.open(manifest_mode, encoding="utf-8")
+
     for policy in policies:
         if policy not in policy_urls:
             raise ValueError(f"Unsupported policy in matrix: {policy}")
@@ -84,6 +114,25 @@ def main() -> None:
                     stem = f"{policy_tag}_{reuse}_c{concurrency}_r{rep}"
                     jsonl_path = raw_dir / f"{stem}.jsonl"
                     report_path = report_dir / f"{stem}_report.json"
+
+                    if args.skip_existing and jsonl_path.exists() and report_path.exists():
+                        report_data = json.loads(report_path.read_text(encoding="utf-8"))
+                        row = {
+                            "policy": policy,
+                            "reuse": reuse,
+                            "concurrency": concurrency,
+                            "repeat_idx": rep,
+                            "seed": seed,
+                            "experiment_tag": args.experiment_tag,
+                            "jsonl_path": str(jsonl_path),
+                            "report_path": str(report_path),
+                            **report_data,
+                        }
+                        if stem not in rows:
+                            manifest_file.write(json.dumps(row) + "\n")
+                            manifest_file.flush()
+                        upsert_row(stem, row)
+                        continue
 
                     run_cmd = [
                         sys.executable,
@@ -135,12 +184,25 @@ def main() -> None:
                         "report_path": str(report_path),
                         **report_data,
                     }
-                    rows.append(row)
+                    manifest_file.write(json.dumps(row) + "\n")
+                    manifest_file.flush()
+                    upsert_row(stem, row)
 
-    manifest_path = out_root / "manifest.jsonl"
-    with manifest_path.open("w", encoding="utf-8") as f:
-        for row in rows:
-            f.write(json.dumps(row) + "\n")
+    manifest_file.close()
+
+    if len(rows) > 0:
+        with manifest_path.open("w", encoding="utf-8") as f:
+            ordered_rows = sorted(
+                rows.values(),
+                key=lambda r: (
+                    str(r.get("policy", "")),
+                    str(r.get("reuse", "")),
+                    int(r.get("concurrency", 0)),
+                    int(r.get("repeat_idx", 0)),
+                ),
+            )
+            for row in ordered_rows:
+                f.write(json.dumps(row) + "\n")
 
     summary_path = out_root / "summary.json"
     summary_path.write_text(

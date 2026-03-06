@@ -1,0 +1,77 @@
+\documentclass[sigconf]{acmart}
+\settopmatter{printacmref=false, printccs=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\setcopyright{none}
+\acmConference{}{}{}
+\acmBooktitle{}
+\acmYear{}
+\copyrightyear{}
+\acmDOI{}
+\acmISBN{}
+\hypersetup{pdfauthor={Anonymous},pdftitle={Late Breaking Results: Adaptive Cache-Load Routing for Bursty TP/DP Inference on an 8-GPU Serving Stack}}
+
+\begin{document}
+
+\title{Late Breaking Results: Adaptive Cache-Load Routing for Bursty TP/DP Inference on an 8-GPU Serving Stack}
+
+\begin{abstract}
+Cache-aware routing improves prefix locality in TP/DP LLM serving, but under bursty high-reuse traffic it can collapse requests onto one worker and create queueing hotspots. This work introduces Adaptive Cache-Load Routing, which combines cache evidence with in-flight load penalties and two safeguards (weak-cache fallback and load-gap fallback) in an SGLang-based 8-GPU serving stack. In targeted stress scenarios over reuse\,$\times$\,concurrency buckets, the adaptive policy improves aggregate TTFT p95, cluster TPS, and SLO goodput versus round-robin, least-load, and pure cache-aware baselines, while substantially reducing hotspot skew relative to pure cache-aware routing.
+\end{abstract}
+
+\keywords{LLM Serving, Multi-GPU Inference, Tensor Parallelism, Data Parallelism, Cache-Aware Routing, Load Balancing}
+
+\maketitle
+
+\section{Problem \& Insight}
+Modern online serving stacks combine tensor parallelism (TP) and data parallelism (DP), so routing quality directly impacts tail latency and cluster efficiency \cite{megatron_sc21,tail_at_scale,c3_nsdi15}. In an 8-GPU deployment (4 DP workers $\times$ TP2), pure cache-aware routing shows a recurring pathology in bursty high-reuse traffic: one worker can become dominant while peers idle, causing tail-risk amplification despite high predicted cache affinity. This behavior is visible in stress buckets where worker imbalance approaches full concentration.
+
+The practical goal is therefore not ``maximum cache-hit preference'' but ``cache affinity with bounded concentration.'' This work focuses on that tradeoff and removes peripheral storylines to keep a single LBR narrative: identify cache-aware hotspot collapse, apply one lightweight mitigation, and report the resulting latency/throughput/skew movement.
+
+\section{Method}
+For each incoming request and worker $w$, routing uses a cache-load score:
+\[
+\text{score}(w)=\text{cache\_score}(w)-\lambda\cdot \text{in\_flight}(w).
+\]
+Here, \texttt{cache\_score} comes from multi-prefix evidence (256/512/1024/2048 fingerprints), and \texttt{in\_flight} is the current per-worker queued/active request count proxy. Two safeguards prevent brittle choices: (1) \textbf{weak-cache fallback} to least-load when best cache evidence is below threshold $\tau$; (2) \textbf{load-gap fallback} when the score-selected worker is excessively more loaded than the least-loaded candidate.
+
+Baselines are defined as follows: \textbf{RR} (round-robin), \textbf{least-load} (minimum in-flight), \textbf{cache-aware} (maximum cache score only), and \textbf{adaptive} (cache-load score plus safeguards). Metrics are: \textbf{TTFT p95} (95th percentile time-to-first-token), \textbf{cluster TPS} (aggregate generated tokens/s estimate), \textbf{SLO goodput} (requests/s meeting the TTFT target), and \textbf{worker skew ratio} (benchmark imbalance score; larger is worse).
+
+\section{Results}
+Table~\ref{tab:main} reports aggregate means across 9 workload buckets from \texttt{results/matrix\_adaptive\_smoke/stats\_summary.csv} (reuse \{low, mid, high\} and concurrency \{4,16,32\}, all averages over 2 repeated runs per bucket). Adaptive achieves the best aggregate TTFT p95, cluster TPS, and SLO goodput. Compared with pure cache-aware, adaptive reduces TTFT p95 by 8.16\% (304.36 vs.
+331.42), improves cluster TPS by 19.23\% (69.42 vs.
+58.22), and improves SLO goodput by 103.18\% (2.184 vs.
+1.075), while lowering skew from 0.856 to 0.652.
+
+\begin{table}[t]
+\caption{Aggregate means across 9 buckets (smoke matrix)}
+\label{tab:main}
+\centering
+\begin{tabular}{lcccc}
+\hline
+Policy & TTFT p95 (ms)$\downarrow$ & Cluster TPS$\uparrow$ & SLO Goodput$\uparrow$ & Skew$\downarrow$ \\
+\hline
+RR & 340.10 & 62.39 & 1.612 & \textbf{0.500} \\
+Least-load & 316.84 & 66.16 & 1.807 & 0.551 \\
+Cache-aware & 331.42 & 58.22 & 1.075 & 0.856 \\
+Adaptive & \textbf{304.36} & \textbf{69.42} & \textbf{2.184} & 0.652 \\
+\hline
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:skewcache} shows that pure cache-aware remains highly concentrated in several reuse settings, whereas adaptive keeps concentration bounded while preserving high cache-hit behavior. This directly supports the core claim: adaptive routing mitigates cache-aware hotspots instead of maximizing affinity at any cost. For completeness, in the earlier best-compare matrix, the TPS gain over RR is 1.46\% (70.44 vs.
+69.43).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig_skew_cachehit.png}
+  \caption{Worker-skew and cache-hit comparison under targeted stress scenarios. Adaptive avoids the cache-aware concentration pattern while retaining high cache evidence.}
+  \label{fig:skewcache}
+\end{figure}
+
+\section{Conclusion \& Limitation}
+Adaptive Cache-Load Routing provides a simple and deployable mitigation for burst-induced cache-aware hotspot collapse in 8-GPU TP/DP serving, improving aggregate latency/throughput/goodput while reducing pathological skew against pure cache-aware routing. The evidence here is bounded to a fixed software stack, model set, and controlled stress matrix; broader heterogeneous and longer trace-driven studies are needed before making universal claims.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{ref}
+
+\end{document}

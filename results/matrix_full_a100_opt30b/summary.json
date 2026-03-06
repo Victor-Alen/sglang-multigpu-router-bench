@@ -1,0 +1,21 @@
+{
+  "rows": 189,
+  "policies": [
+    "rr",
+    "least-load",
+    "cache-aware"
+  ],
+  "reuse": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "concurrency": [
+    4,
+    16,
+    32
+  ],
+  "repeats": 7,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_full_a100_opt30b/manifest.jsonl",
+  "experiment_tag": "baseline_full"
+}

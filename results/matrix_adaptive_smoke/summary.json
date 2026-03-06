@@ -1,0 +1,22 @@
+{
+  "rows": 72,
+  "policies": [
+    "rr",
+    "least-load",
+    "cache-aware",
+    "adaptive"
+  ],
+  "reuse": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "concurrency": [
+    4,
+    16,
+    32
+  ],
+  "repeats": 2,
+  "manifest": "/home/thjiang/sglang/sglang-multigpu-router-bench/results/matrix_adaptive_smoke/manifest.jsonl",
+  "experiment_tag": "adaptive_smoke"
+}
