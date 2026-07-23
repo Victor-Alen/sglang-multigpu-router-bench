@@ -1,123 +1,88 @@
-# sglang-multigpu-router-bench
+# SGLang Multi-GPU Router Benchmark
 
-## 目录结构
+Benchmark and reference implementation for evaluating request routing strategies across SGLang workers. The project focuses on reproducible measurements of latency, throughput, cache locality, and load balance for multi-GPU serving deployments.
 
-- `router/`: 入口路由（RR / least-load / cache-aware）
-- `workers/`: Worker 启动脚本
-- `clients/`: OpenAI-compatible client demo
-- `bench/`: workload + 跑分脚本 + 报告
-- `configs/`: 集群配置示例
-- `results/`: 输出与图表
+## Capabilities
 
-## Day 1：多卡 serving 跑通（TP / DP）
+- OpenAI-compatible request routing to multiple SGLang workers.
+- Round-robin, least-load, and cache-aware routing policies.
+- Configurable worker health checks, concurrency limits, and request workloads.
+- High-reuse and low-reuse workloads for measuring prefix-cache effects.
+- JSONL benchmark traces and machine-readable summary reports.
+- Support for tensor-parallel and data-parallel SGLang serving layouts.
 
-目标：一条命令多卡启动，并用 OpenAI-compatible client 调通。
+## Architecture
 
-示例（按实际模型与显卡配置修改）：
+```text
+Client → Router → SGLang Workers → Metrics and Benchmark Reports
+```
+
+The router selects a worker for each request, forwards the OpenAI-compatible API call, and records routing decisions and serving metrics. Cache-aware routing uses a deterministic prefix fingerprint and can fall back to load-based selection when reuse is insufficient.
+
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `router/` | Router service and policy implementations |
+| `workers/` | Multi-worker launch and lifecycle scripts |
+| `clients/` | OpenAI-compatible client examples |
+| `bench/` | Workload generation, execution, and reporting |
+| `configs/` | Deployment and benchmark configurations |
+| `results/` | Local benchmark outputs (not source-controlled) |
+
+## Requirements
+
+- Linux with Python 3.9 or newer
+- NVIDIA driver and CUDA-compatible SGLang installation for live serving
+- Python packages: `fastapi`, `uvicorn`, `httpx`, and `pyyaml`
+
+Install the Python dependencies:
+
+```bash
+python -m pip install fastapi uvicorn httpx pyyaml
+```
+
+## Quick start
+
+Start an SGLang server with the desired tensor/data parallel layout:
 
 ```bash
 python -m sglang.launch_server \
-  --model-path <MODEL> \
+  --model-path /path/to/model \
   --tp-size 2 \
   --dp-size 1 \
   --host 0.0.0.0 \
   --port 30000
 ```
 
-并发验证：
+Launch multiple workers on assigned GPUs using the provided worker script:
 
 ```bash
-python clients/openai_client_demo.py --base-url http://127.0.0.1:30000/v1 --concurrency 8
-```
-
-记录：显存占用、最大并发 OOM 情况、启动耗时。
-
-## Day 2：Router baseline（RR / least-load）+ worker 管理
-
-目标：一个入口 + 多个 worker；路由转发 `/v1/chat/completions`。
-
-要点：
-
-- 同机多 worker（不同端口）
-- 健康检查
-- 并发限流（semaphore）
-- 失败重试（可选）
-
-## Day 3：Cache-Aware Routing
-
-思路：
-
-- 对请求 prompt 生成 prefix 指纹
-- Router 维护 worker 最近指纹集合/计数
-- 命中度最高优先
-- 输出 metrics：`cache_hit_pred`、`route_reason`、`worker_selected`
-
-## Day 4：Benchmark
-
-Workload：
-
-- A 高复用：固定 system prompt + 固定长背景
-- B 低复用：随机背景
-
-指标：
-
-- TTFT（p50 / p95）
-- 生成吞吐 tokens/s
-- 路由预测命中率 vs 实际收益
-- Worker 利用率
-
-## Day 5：面试故事线
-
-三张图：
-
-- 架构图：Client → Router → Workers → Metrics
-- A/B workload 的 TTFT / throughput
-- 命中率与收益相关性
-
-五个常见追问（参考）：
-
-- 为什么高复用收益大
-- TP / DP 如何选
-- 多节点怎么做
-- 长上下文怎么扩
-- 为什么 benchmark 公平
-
-## 运行顺序建议
-
-1. 启动多卡 server
-2. 启动多 worker（本机多个端口）
-3. 启动 router
-4. 跑 client 并发验证
-5. 跑 benchmark 输出结果
-
-## 依赖
-
-- Python 3.9+
-- `pip install fastapi uvicorn httpx pyyaml`
-
-## 快速启动
-
-1) 启动多个 worker（同机多端口）：
-
-```bash
-MODEL_PATH=meta-llama/Meta-Llama-3-8B-Instruct \
+MODEL_PATH=/path/to/model \
 TP_SIZE=2 DP_SIZE=1 NUM_WORKERS=2 GPU_IDS=0,1,2,3 \
 bash workers/start_workers.sh
 ```
 
-2) 启动 router：
+Start the router:
 
 ```bash
-python router/app.py --config configs/cluster.yaml --policy rr --port 8088
+python router/app.py \
+  --config configs/cluster.yaml \
+  --policy least-load \
+  --port 8088
 ```
 
-3) 并发验证：
+Validate the endpoint with the client example:
 
 ```bash
-python clients/openai_client_demo.py --base-url http://127.0.0.1:8088/v1 --concurrency 8
+python clients/openai_client_demo.py \
+  --base-url http://127.0.0.1:8088/v1 \
+  --concurrency 8
 ```
 
-## Cache-Aware Routing
+## Routing policies
+
+Round-robin provides a deterministic baseline. Least-load prioritizes workers with lower active request and token load. Cache-aware routing ranks workers by prefix locality and can be configured with a load-based fallback:
 
 ```bash
 python router/app.py \
@@ -127,26 +92,44 @@ python router/app.py \
   --cache-entries 4096
 ```
 
-## Benchmark
+Inspect `/metrics` to compare route decisions, cache predictions, fallback behavior, latency, and worker balance.
 
-高复用（A）：
+## Benchmark protocol
+
+Run a high-reuse workload:
 
 ```bash
 python bench/run.py --workload high --output results/bench_high.jsonl
-python bench/report.py --input results/bench_high.jsonl --output results/bench_high_report.json
+python bench/report.py --input results/bench_high.jsonl \
+  --output results/bench_high_report.json
 ```
 
-低复用（B）：
+Run a low-reuse workload:
 
 ```bash
 python bench/run.py --workload low --output results/bench_low.jsonl
-python bench/report.py --input results/bench_low.jsonl --output results/bench_low_report.json
+python bench/report.py --input results/bench_low.jsonl \
+  --output results/bench_low_report.json
 ```
 
-## 需要保留的材料
+Record the model revision, TP/DP configuration, GPU assignment, concurrency, workload seed, and software versions with every run. Compare policies using the same request trace and report:
 
-- 启动命令（含 `--tp-size` / `--dp-size`）
-- `nvidia-smi` 截图
-- server log（含 tp/dp 配置）
-- 并发验证输出
-- benchmark 的 JSONL + report
+- TTFT and end-to-end latency (p50/p95/p99)
+- Decode and aggregate throughput
+- Prefix-cache prediction and realized reuse
+- Worker utilization and load-balance spread
+- Router decision overhead and error/retry rates
+
+Do not commit generated logs, checkpoints, or benchmark results; keep them in the local `results/` directory or external artifact storage.
+
+## Reproducibility and operations
+
+Use fixed workload seeds and preserve the complete command line for each experiment. Before a GPU-backed run, verify ownership and availability with `nvidia-smi`. For shared hosts, isolate worker ports and cleanly stop all processes after the run.
+
+## Related work
+
+The RL rollout control-plane extensions built on this serving benchmark are maintained in the companion repository: [sglang-multigpu-router-rl-infra](https://github.com/Victor-Alen/sglang-multigpu-router-rl-infra).
+
+## License
+
+See [LICENSE](LICENSE) for distribution terms.
