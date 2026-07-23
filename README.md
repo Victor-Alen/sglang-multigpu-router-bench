@@ -126,10 +126,6 @@ Do not commit generated logs, checkpoints, or benchmark results; keep them in th
 
 Use fixed workload seeds and preserve the complete command line for each experiment. Before a GPU-backed run, verify ownership and availability with `nvidia-smi`. For shared hosts, isolate worker ports and cleanly stop all processes after the run.
 
-## Related work
-
-The RL rollout control-plane extensions built on this serving benchmark are maintained in the companion repository: [sglang-multigpu-router-rl-infra](https://github.com/Victor-Alen/sglang-multigpu-router-rl-infra).
-
 ## License
 
 See [LICENSE](LICENSE) for distribution terms.
